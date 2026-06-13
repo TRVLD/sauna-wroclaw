@@ -21,7 +21,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Slider } from "@/components/ui/slider"
 import { Search, SlidersHorizontal, Thermometer, X } from "lucide-react"
 
-type Sortowanie = "nazwa" | "najwiecej_saun"
+type Sortowanie = "" | "nazwa" | "najwiecej_saun" | "lgbt"
 
 const ZAKRES_DOMYSLNY: [number, number] = [TEMP_MIN, TEMP_MAX]
 
@@ -31,7 +31,7 @@ export function SaunariaExplorer() {
   const [typFiltr, setTypFiltr] = useState<TypSauny[]>([])
   const [tylkoCeremonieTeraz, setTylkoCeremonieTeraz] = useState(false)
   const [zakresTemp, setZakresTemp] = useState<[number, number]>(ZAKRES_DOMYSLNY)
-  const [sort, setSort] = useState<Sortowanie>("nazwa")
+  const [sort, setSort] = useState<Sortowanie>("")
   const [wybrane, setWybrane] = useState<Saunarium | null>(null)
   const [open, setOpen] = useState(false)
 
@@ -120,9 +120,12 @@ export function SaunariaExplorer() {
       return pasujeTekst && pasujeTyp && pasujeTemp && pasujeCeremonia
     })
 
-    lista = [...lista].sort((a, b) =>
-      sort === "nazwa" ? a.nazwa.localeCompare(b.nazwa, "pl") : b.sauny.length - a.sauny.length,
-    )
+    lista = [...lista].sort((a, b) => {
+      if (sort === "najwiecej_saun") return b.sauny.length - a.sauny.length
+      if (sort === "lgbt") return b.ratingLGBT - a.ratingLGBT || a.nazwa.localeCompare(b.nazwa, "pl")
+      // "" oraz "nazwa" → alfabetycznie
+      return a.nazwa.localeCompare(b.nazwa, "pl")
+    })
     return lista
   }, [szukaj, typFiltr, tylkoCeremonieTeraz, zakresTemp, tempAktywna, sort, teraz])
 
@@ -181,11 +184,12 @@ export function SaunariaExplorer() {
         </div>
         <Select value={sort} onValueChange={(v) => setSort(v as Sortowanie)}>
           <SelectTrigger className="sm:w-56" aria-label="Sortowanie">
-            <SelectValue />
+            <SelectValue placeholder="Sortuj" />
           </SelectTrigger>
           <SelectContent>
             <SelectItem value="nazwa">Sortuj: alfabetycznie</SelectItem>
             <SelectItem value="najwiecej_saun">Sortuj: najwięcej saun</SelectItem>
+            <SelectItem value="lgbt">Sortuj: przyjazne LGBT+</SelectItem>
           </SelectContent>
         </Select>
       </div>
