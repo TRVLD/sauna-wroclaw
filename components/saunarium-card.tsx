@@ -21,7 +21,7 @@ export function SaunariumCard({ saunarium, dzisiaj, terazMin, czasGotowy, onOtwo
 
   return (
     <Card
-      className="group relative flex h-full cursor-pointer flex-col gap-0 overflow-hidden p-0 transition-shadow hover:shadow-md"
+      className="group flex h-full cursor-pointer flex-col gap-0 overflow-hidden p-0 transition-shadow hover:shadow-md"
       onClick={() => onOtworz(s)}
       role="button"
       tabIndex={0}
@@ -33,19 +33,18 @@ export function SaunariumCard({ saunarium, dzisiaj, terazMin, czasGotowy, onOtwo
       }}
       aria-label={`Zobacz szczegóły: ${s.nazwa}`}
     >
-      {/* Licznik w rogu — czas do otwarcia / zamknięcia obiektu */}
-      <div className="absolute right-3 top-3 z-10">
-        <LicznikObiektu godziny={s.godzinyOtwarcia} dzien={dzisiaj} terazMin={terazMin} czasGotowy={czasGotowy} />
-      </div>
-
       <div className="flex flex-1 flex-col p-5">
-        <div className="mb-2 flex flex-wrap items-center gap-2 pr-28">
+        <div className="mb-3 flex flex-wrap items-center gap-2">
           <Badge variant="secondary" className="text-xs">
             {s.dzielnica}
           </Badge>
           <Badge variant="outline" className="text-xs">
             {s.sauny.length} saun
           </Badge>
+          {/* Licznik — czas do otwarcia / zamknięcia obiektu */}
+          <div className="ml-auto">
+            <LicznikObiektu godziny={s.godzinyOtwarcia} dzien={dzisiaj} terazMin={terazMin} czasGotowy={czasGotowy} />
+          </div>
         </div>
 
         <h3 className="font-heading text-xl leading-tight text-balance">{s.nazwa}</h3>

@@ -18,14 +18,19 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
   if (status.doZmianyMin === null) return null
 
   const { otwarte } = status
-  const label = otwarte ? "do zamknięcia" : "do otwarcia"
+  const slowoStanu = otwarte ? "Otwarte" : "Zamknięte"
+  const akcja = otwarte ? "zamknięcie za" : "otwarcie za"
   const czas = formatOdliczanie(status.doZmianyMin)
 
   return (
     <div
-      className="flex items-center gap-1.5 rounded-full border border-border bg-card/85 py-1 pl-1.5 pr-2.5 shadow-sm backdrop-blur-sm"
-      title={`${otwarte ? "Otwarte" : "Zamknięte"} — ${label} ${czas}`}
-      aria-label={`${otwarte ? "Obiekt otwarty" : "Obiekt zamknięty"}, ${label} ${czas} (godziny:minuty)`}
+      className={`inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs shadow-sm ${
+        otwarte
+          ? "border-accent/40 bg-accent/10 text-accent-foreground"
+          : "border-border bg-muted text-muted-foreground"
+      }`}
+      title={`${slowoStanu} — ${akcja} ${czas} (godz:min)`}
+      aria-label={`Obiekt ${otwarte ? "otwarty" : "zamknięty"}, ${akcja} ${czas} godzin i minut`}
     >
       <span
         className={`relative flex h-2 w-2 shrink-0 items-center justify-center ${
@@ -38,10 +43,10 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
         )}
         <span className="relative inline-flex h-2 w-2 rounded-full bg-current" />
       </span>
-      <span className="font-mono text-xs font-semibold leading-none tabular-nums text-foreground">{czas}</span>
-      <span className="text-[10px] font-medium uppercase leading-none tracking-wide text-muted-foreground">
-        {label}
-      </span>
+      <span className={`font-medium leading-none ${otwarte ? "text-accent" : "text-foreground"}`}>{slowoStanu}</span>
+      <span className="leading-none text-muted-foreground">·</span>
+      <span className="leading-none text-muted-foreground">{akcja}</span>
+      <span className="font-mono font-semibold leading-none tabular-nums text-foreground">{czas}</span>
     </div>
   )
 }
