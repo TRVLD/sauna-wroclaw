@@ -1,5 +1,6 @@
 "use client"
 
+import { useState } from "react"
 import type { DzienTygodnia, GodzinyOtwarcia } from "@/lib/saunaria-data"
 import { statusObiektu, formatOdliczanie } from "@/lib/ceremony-utils"
 
@@ -10,8 +11,11 @@ interface Props {
   czasGotowy: boolean
 }
 
-// Niewielki, elegancki licznik (HH:MM) do otwarcia lub zamknięcia obiektu.
+// Kompaktowy wskaźnik w rogu karty: domyślnie "Otwarte"/"Zamknięte",
+// po najechaniu myszką lub dotknięciu pokazuje odliczanie (godz:min).
 export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) {
+  const [pokaz, setPokaz] = useState(false)
+
   if (!czasGotowy) return null
 
   const status = statusObiektu(godziny, dzien, terazMin)
@@ -23,14 +27,24 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
   const czas = formatOdliczanie(status.doZmianyMin)
 
   return (
-    <div
-      className={`inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs shadow-sm ${
+    <button
+      type="button"
+      onMouseEnter={() => setPokaz(true)}
+      onMouseLeave={() => setPokaz(false)}
+      onFocus={() => setPokaz(true)}
+      onBlur={() => setPokaz(false)}
+      onClick={(e) => {
+        // Nie otwieraj karty — to tylko podgląd odliczania.
+        e.stopPropagation()
+        setPokaz((p) => !p)
+      }}
+      className={`inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm transition-colors ${
         otwarte
-          ? "border-accent/40 bg-accent/10 text-accent-foreground"
+          ? "border-accent/40 bg-accent/10 text-accent"
           : "border-border bg-muted text-muted-foreground"
       }`}
-      title={`${slowoStanu} — ${akcja} ${czas} (godz:min)`}
-      aria-label={`Obiekt ${otwarte ? "otwarty" : "zamknięty"}, ${akcja} ${czas} godzin i minut`}
+      title={`${slowoStanu} · ${akcja} ${czas} (godz:min)`}
+      aria-label={`Obiekt ${otwarte ? "otwarty" : "zamknięty"} — ${akcja} ${czas} godzin i minut`}
     >
       <span
         className={`relative flex h-2 w-2 shrink-0 items-center justify-center ${
@@ -43,10 +57,13 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
         )}
         <span className="relative inline-flex h-2 w-2 rounded-full bg-current" />
       </span>
-      <span className={`font-medium leading-none ${otwarte ? "text-accent" : "text-foreground"}`}>{slowoStanu}</span>
-      <span className="leading-none text-muted-foreground">·</span>
-      <span className="leading-none text-muted-foreground">{akcja}</span>
-      <span className="font-mono font-semibold leading-none tabular-nums text-foreground">{czas}</span>
-    </div>
+      {pokaz ? (
+        <span className="font-medium text-foreground">
+          {akcja} <span className="font-mono font-semibold tabular-nums">{czas}</span>
+        </span>
+      ) : (
+        <span className="font-medium">{slowoStanu}</span>
+      )}
+    </button>
   )
 }
