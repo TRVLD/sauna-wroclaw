@@ -1,25 +1,39 @@
 "use client"
 
 import { useMemo, useState } from "react"
-import { SAUNARIA, TYPY_SAUN, type Saunarium, type TypSauny } from "@/lib/saunaria-data"
+import {
+  SAUNARIA,
+  TYPY_SAUN,
+  TEMP_MIN,
+  TEMP_MAX,
+  saunaWZakresie,
+  type Saunarium,
+  type TypSauny,
+} from "@/lib/saunaria-data"
 import { useTerazInfo } from "@/hooks/use-teraz"
 import { SaunariumCard } from "./saunarium-card"
 import { SaunariumDialog } from "./saunarium-dialog"
 import { Input } from "@/components/ui/input"
 import { Badge } from "@/components/ui/badge"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Search, SlidersHorizontal, X } from "lucide-react"
+import { Slider } from "@/components/ui/slider"
+import { Search, SlidersHorizontal, Thermometer, X } from "lucide-react"
 
 type Sortowanie = "nazwa" | "najwiecej_saun"
+
+const ZAKRES_DOMYSLNY: [number, number] = [TEMP_MIN, TEMP_MAX]
 
 export function SaunariaExplorer() {
   const teraz = useTerazInfo()
   const [szukaj, setSzukaj] = useState("")
   const [typFiltr, setTypFiltr] = useState<TypSauny[]>([])
   const [tylkoCeremonieTeraz, setTylkoCeremonieTeraz] = useState(false)
+  const [zakresTemp, setZakresTemp] = useState<[number, number]>(ZAKRES_DOMYSLNY)
   const [sort, setSort] = useState<Sortowanie>("nazwa")
   const [wybrane, setWybrane] = useState<Saunarium | null>(null)
   const [open, setOpen] = useState(false)
+
+  const tempAktywna = zakresTemp[0] !== TEMP_MIN || zakresTemp[1] !== TEMP_MAX
 
   function przelaczTyp(t: TypSauny) {
     setTypFiltr((prev) => (prev.includes(t) ? prev.filter((x) => x !== t) : [...prev, t]))
@@ -27,6 +41,7 @@ export function SaunariaExplorer() {
 
   const wyniki = useMemo(() => {
     const q = szukaj.trim().toLowerCase()
+    const [tMin, tMax] = zakresTemp
     let lista = SAUNARIA.filter((s) => {
       const pasujeTekst =
         q === "" ||
@@ -37,6 +52,9 @@ export function SaunariaExplorer() {
 
       const pasujeTyp = typFiltr.length === 0 || typFiltr.every((t) => s.sauny.some((x) => x.typ === t))
 
+      // Saunarium pasuje, jeśli ma choć jedną saunę w wybranym zakresie temperatur.
+      const pasujeTemp = !tempAktywna || s.sauny.some((x) => saunaWZakresie(x, tMin, tMax))
+
       const pasujeCeremonia =
         !tylkoCeremonieTeraz ||
         (teraz.gotowe &&
@@ -45,21 +63,22 @@ export function SaunariaExplorer() {
             return h * 60 + m >= teraz.minuty
           }))
 
-      return pasujeTekst && pasujeTyp && pasujeCeremonia
+      return pasujeTekst && pasujeTyp && pasujeTemp && pasujeCeremonia
     })
 
     lista = [...lista].sort((a, b) =>
       sort === "nazwa" ? a.nazwa.localeCompare(b.nazwa, "pl") : b.sauny.length - a.sauny.length,
     )
     return lista
-  }, [szukaj, typFiltr, tylkoCeremonieTeraz, sort, teraz])
+  }, [szukaj, typFiltr, tylkoCeremonieTeraz, zakresTemp, tempAktywna, sort, teraz])
 
-  const aktywneFiltry = typFiltr.length > 0 || tylkoCeremonieTeraz || szukaj.trim() !== ""
+  const aktywneFiltry = typFiltr.length > 0 || tylkoCeremonieTeraz || tempAktywna || szukaj.trim() !== ""
 
   function wyczysc() {
     setSzukaj("")
     setTypFiltr([])
     setTylkoCeremonieTeraz(false)
+    setZakresTemp(ZAKRES_DOMYSLNY)
   }
 
   function otworz(s: Saunarium) {
@@ -139,6 +158,31 @@ export function SaunariaExplorer() {
             </button>
           )
         })}
+      </div>
+
+      {/* Suwak temperatury */}
+      <div className="mb-4 rounded-xl border border-border bg-card p-4">
+        <div className="mb-3 flex items-center justify-between gap-3">
+          <span className="flex items-center gap-2 text-sm font-medium text-foreground">
+            <Thermometer className="h-4 w-4 text-primary" aria-hidden="true" />
+            Temperatura sauny
+          </span>
+          <span className="font-mono text-sm font-medium text-primary" aria-live="polite">
+            {zakresTemp[0]}–{zakresTemp[1]} °C
+          </span>
+        </div>
+        <Slider
+          value={zakresTemp}
+          onValueChange={(v) => setZakresTemp([v[0], v[1]] as [number, number])}
+          min={TEMP_MIN}
+          max={TEMP_MAX}
+          step={5}
+          aria-label="Zakres temperatury sauny"
+        />
+        <div className="mt-2 flex justify-between text-xs text-muted-foreground">
+          <span>{TEMP_MIN} °C</span>
+          <span>{TEMP_MAX} °C</span>
+        </div>
       </div>
 
       <div className="mb-6 flex flex-wrap items-center gap-3">

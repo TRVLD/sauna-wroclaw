@@ -621,3 +621,24 @@ export const ZASADY_SAUNOWANIA = [
     ],
   },
 ]
+
+// Zakres temperatur występujący w danych — używany m.in. przez suwak filtra.
+export const TEMP_MIN = 10
+export const TEMP_MAX = 120
+
+// Parsuje tekst temperatury (np. "85–95 °C", "100 °C", "40-50°C") na zakres liczbowy.
+// Zwraca null, gdy nie da się odczytać żadnej liczby.
+export function parsujTemperature(tekst: string): { min: number; max: number } | null {
+  const liczby = tekst.match(/\d+/g)
+  if (!liczby || liczby.length === 0) return null
+  const wartosci = liczby.map(Number)
+  return { min: Math.min(...wartosci), max: Math.max(...wartosci) }
+}
+
+// Czy sauna mieści się (choć częściowo) w wybranym zakresie temperatur?
+export function saunaWZakresie(sauna: Sauna, min: number, max: number): boolean {
+  const zakres = parsujTemperature(sauna.temperatura)
+  if (!zakres) return false
+  // Nakładanie się przedziałów [zakres.min, zakres.max] i [min, max].
+  return zakres.max >= min && zakres.min <= max
+}
