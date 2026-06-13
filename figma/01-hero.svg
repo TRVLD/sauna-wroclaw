@@ -1,0 +1,74 @@
+<svg width="1440" height="760" viewBox="0 0 1440 760" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>01 — Hero</title>
+  <defs>
+    <linearGradient id="heroPhoto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A4A2E"/>
+      <stop offset="1" stop-color="#3B2A1E"/>
+    </linearGradient>
+    <linearGradient id="heroFade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FBF7F0" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#FBF7F0" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#FBF7F0" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background photo placeholder -->
+  <rect width="1440" height="760" fill="url(#heroPhoto)"/>
+  <text x="1360" y="44" font-size="13" fill="#FBF7F0" fill-opacity="0.55" text-anchor="end">Zdjęcie tła: wnętrze sauny (/images/sauna-hero.png)</text>
+  <rect width="1440" height="760" fill="url(#heroFade)"/>
+
+  <!-- Nav -->
+  <g>
+    <text x="80" y="58" font-family="Fraunces, serif" font-size="22" font-weight="600" fill="#FBF7F0">Saunaria Wrocław</text>
+  </g>
+
+  <!-- Eyebrow badge -->
+  <g>
+    <rect x="80" y="220" width="370" height="34" rx="17" fill="#FFFEFB" fill-opacity="0.85" stroke="#B0613B" stroke-opacity="0.35"/>
+    <path d="M104 231 a6 6 0 0 1 8 0 a5 5 0 0 1 -4 9 a5 5 0 0 1 -4 -9z" fill="#B0613B"/>
+    <text x="122" y="242" font-size="14" font-weight="500" fill="#B0613B">Przewodnik po saunach we Wrocławiu</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="80" y="320" font-family="Fraunces, serif" font-size="58" font-weight="600" fill="#3B2F26">
+    <tspan x="80" dy="0">Odkryj najlepsze saunaria</tspan>
+    <tspan x="80" dy="66">w mieście i sprawdź, kiedy</tspan>
+    <tspan x="80" dy="66">zaczyna się ceremonia</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="80" y="540" font-size="19" fill="#8A7B6B">
+    <tspan x="80" dy="0">Przeglądaj obiekty, porównuj sauny i zobacz na żywo najbliższe seanse</tspan>
+    <tspan x="80" dy="28">zapachowe oraz pełne terminarze ceremonii — wszystko w jednym miejscu.</tspan>
+  </text>
+
+  <!-- Buttons -->
+  <g>
+    <rect x="80" y="592" width="196" height="50" rx="10" fill="#B0613B"/>
+    <text x="178" y="623" font-size="16" font-weight="500" fill="#FDFBF6" text-anchor="middle">Znajdź saunarium</text>
+  </g>
+  <g>
+    <rect x="292" y="592" width="196" height="50" rx="10" fill="#FFFEFB" fill-opacity="0.85" stroke="#E7DECF"/>
+    <text x="390" y="623" font-size="16" font-weight="500" fill="#3B2F26" text-anchor="middle">Jak się saunować?</text>
+  </g>
+
+  <!-- Stats -->
+  <g>
+    <circle cx="100" cy="700" r="20" fill="#B0613B" fill-opacity="0.12"/>
+    <path d="M94 700 h12 M100 694 v12" stroke="#B0613B" stroke-width="2"/>
+    <text x="132" y="697" font-family="Fraunces, serif" font-size="22" font-weight="600" fill="#3B2F26">6</text>
+    <text x="132" y="716" font-size="14" fill="#8A7B6B">saunariów w mieście</text>
+  </g>
+  <g>
+    <circle cx="320" cy="700" r="20" fill="#B0613B" fill-opacity="0.12"/>
+    <path d="M320 690 a6 6 0 0 1 4 12 a5 5 0 0 1 -8 0 a6 6 0 0 1 4 -12z" fill="#B0613B"/>
+    <text x="352" y="697" font-family="Fraunces, serif" font-size="22" font-weight="600" fill="#3B2F26">40+</text>
+    <text x="352" y="716" font-size="14" fill="#8A7B6B">opisanych saun</text>
+  </g>
+  <g>
+    <circle cx="540" cy="700" r="20" fill="#B0613B" fill-opacity="0.12"/>
+    <rect x="531" y="692" width="18" height="16" rx="3" fill="none" stroke="#B0613B" stroke-width="2"/>
+    <text x="572" y="697" font-family="Fraunces, serif" font-size="22" font-weight="600" fill="#3B2F26">codziennie</text>
+    <text x="572" y="716" font-size="14" fill="#8A7B6B">ceremonie na żywo</text>
+  </g>
+</svg>

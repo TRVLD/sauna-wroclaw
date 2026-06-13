@@ -1,0 +1,102 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>00 — Style Guide</title>
+  <rect width="1440" height="900" fill="#FBF7F0"/>
+
+  <!-- Header -->
+  <text x="80" y="90" font-family="Fraunces, serif" font-size="44" font-weight="600" fill="#3B2F26">Saunaria Wrocław — System projektowy</text>
+  <text x="80" y="124" font-size="18" fill="#8A7B6B">Tokeny kolorów, typografia i komponenty bazowe</text>
+
+  <!-- Colors -->
+  <text x="80" y="190" font-family="Fraunces, serif" font-size="26" font-weight="600" fill="#3B2F26">Kolory</text>
+
+  <g>
+    <rect x="80" y="210" width="160" height="110" rx="14" fill="#FBF7F0" stroke="#E7DECF"/>
+    <text x="96" y="346" font-size="14" font-weight="600" fill="#3B2F26">Background</text>
+    <text x="96" y="366" font-size="13" fill="#8A7B6B">#FBF7F0</text>
+  </g>
+  <g>
+    <rect x="260" y="210" width="160" height="110" rx="14" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="276" y="346" font-size="14" font-weight="600" fill="#3B2F26">Card</text>
+    <text x="276" y="366" font-size="13" fill="#8A7B6B">#FFFEFB</text>
+  </g>
+  <g>
+    <rect x="440" y="210" width="160" height="110" rx="14" fill="#B0613B"/>
+    <text x="456" y="346" font-size="14" font-weight="600" fill="#3B2F26">Primary</text>
+    <text x="456" y="366" font-size="13" fill="#8A7B6B">#B0613B</text>
+  </g>
+  <g>
+    <rect x="620" y="210" width="160" height="110" rx="14" fill="#2E7657"/>
+    <text x="636" y="346" font-size="14" font-weight="600" fill="#3B2F26">Accent</text>
+    <text x="636" y="366" font-size="13" fill="#8A7B6B">#2E7657</text>
+  </g>
+  <g>
+    <rect x="800" y="210" width="160" height="110" rx="14" fill="#D64545"/>
+    <text x="816" y="346" font-size="14" font-weight="600" fill="#3B2F26">Destructive</text>
+    <text x="816" y="366" font-size="13" fill="#8A7B6B">#D64545</text>
+  </g>
+  <g>
+    <rect x="980" y="210" width="160" height="110" rx="14" fill="#EFE7DA" stroke="#E7DECF"/>
+    <text x="996" y="346" font-size="14" font-weight="600" fill="#3B2F26">Secondary</text>
+    <text x="996" y="366" font-size="13" fill="#8A7B6B">#EFE7DA</text>
+  </g>
+  <g>
+    <rect x="1160" y="210" width="160" height="110" rx="14" fill="#3B2F26"/>
+    <text x="1176" y="346" font-size="14" font-weight="600" fill="#3B2F26">Foreground</text>
+    <text x="1176" y="366" font-size="13" fill="#8A7B6B">#3B2F26</text>
+  </g>
+
+  <!-- Typography -->
+  <text x="80" y="440" font-family="Fraunces, serif" font-size="26" font-weight="600" fill="#3B2F26">Typografia</text>
+  <text x="80" y="492" font-family="Fraunces, serif" font-size="48" font-weight="600" fill="#3B2F26">Fraunces — nagłówki</text>
+  <text x="80" y="528" font-size="15" fill="#8A7B6B">Display / H1 / H2 — serif, waga 600</text>
+
+  <text x="80" y="586" font-size="30" font-weight="600" fill="#3B2F26">Inter — treść i interfejs</text>
+  <text x="80" y="616" font-size="15" fill="#8A7B6B">Body, etykiety, przyciski — sans-serif, wagi 400/500/600</text>
+
+  <!-- Components -->
+  <text x="80" y="700" font-family="Fraunces, serif" font-size="26" font-weight="600" fill="#3B2F26">Komponenty bazowe</text>
+
+  <!-- Primary button -->
+  <g>
+    <rect x="80" y="724" width="190" height="48" rx="10" fill="#B0613B"/>
+    <text x="175" y="753" font-size="15" font-weight="500" fill="#FDFBF6" text-anchor="middle">Znajdź saunarium</text>
+  </g>
+  <!-- Secondary button -->
+  <g>
+    <rect x="288" y="724" width="190" height="48" rx="10" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="383" y="753" font-size="15" font-weight="500" fill="#3B2F26" text-anchor="middle">Jak się saunować?</text>
+  </g>
+  <!-- Badge secondary -->
+  <g>
+    <rect x="500" y="732" width="120" height="32" rx="16" fill="#EFE7DA"/>
+    <text x="560" y="753" font-size="13" fill="#3B2F26" text-anchor="middle">Stare Miasto</text>
+  </g>
+  <!-- Badge outline -->
+  <g>
+    <rect x="636" y="732" width="92" height="32" rx="16" fill="#FBF7F0" stroke="#E7DECF"/>
+    <text x="682" y="753" font-size="13" fill="#3B2F26" text-anchor="middle">8 saun</text>
+  </g>
+  <!-- Status open -->
+  <g>
+    <rect x="744" y="732" width="108" height="32" rx="16" fill="#E7F1EC" stroke="#2E7657"/>
+    <circle cx="764" cy="748" r="4" fill="#2E7657"/>
+    <text x="800" y="753" font-size="13" font-weight="500" fill="#2E7657" text-anchor="middle">Otwarte</text>
+  </g>
+  <!-- Status closed -->
+  <g>
+    <rect x="868" y="732" width="112" height="32" rx="16" fill="#FBE9E9" stroke="#D64545"/>
+    <circle cx="888" cy="748" r="4" fill="#D64545"/>
+    <text x="928" y="753" font-size="13" font-weight="500" fill="#D64545" text-anchor="middle">Zamknięte</text>
+  </g>
+
+  <!-- Rating LGBT -->
+  <g>
+    <text x="80" y="838" font-size="14" fill="#8A7B6B">Rating LGBT+</text>
+    <rect x="80" y="852" width="14" height="14" rx="7" fill="#e40303"/>
+    <rect x="100" y="852" width="14" height="14" rx="7" fill="#ff8c00"/>
+    <rect x="120" y="852" width="14" height="14" rx="7" fill="#ffed00"/>
+    <rect x="140" y="852" width="14" height="14" rx="7" fill="#008026"/>
+    <rect x="160" y="852" width="14" height="14" rx="7" fill="#FBF7F0" stroke="#E7DECF" stroke-width="1.5"/>
+    <text x="186" y="864" font-size="14" font-weight="500" fill="#3B2F26">Bardzo przyjazne</text>
+  </g>
+</svg>

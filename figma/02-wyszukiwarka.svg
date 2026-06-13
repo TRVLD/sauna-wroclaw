@@ -1,0 +1,154 @@
+<svg width="1440" height="1060" viewBox="0 0 1440 1060" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>02 — Wyszukiwarka</title>
+  <rect width="1440" height="1060" fill="#FBF7F0"/>
+
+  <!-- Section header -->
+  <text x="80" y="96" font-family="Fraunces, serif" font-size="38" font-weight="600" fill="#3B2F26">Znajdź swoje saunarium</text>
+  <text x="80" y="128" font-size="17" fill="#8A7B6B">Wyszukaj po nazwie lub dzielnicy, filtruj po typie sauny i temperaturze.</text>
+
+  <!-- Search input -->
+  <g>
+    <rect x="80" y="156" width="940" height="50" rx="10" fill="#FFFEFB" stroke="#E7DECF"/>
+    <circle cx="112" cy="181" r="7" fill="none" stroke="#8A7B6B" stroke-width="2"/>
+    <line x1="117" y1="186" x2="123" y2="192" stroke="#8A7B6B" stroke-width="2"/>
+    <text x="136" y="186" font-size="16" fill="#8A7B6B">Szukaj saunarium (np. Aquapark, Stare Miasto)…</text>
+  </g>
+  <!-- Sort dropdown -->
+  <g>
+    <rect x="1036" y="156" width="324" height="50" rx="10" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="1056" y="186" font-size="16" fill="#8A7B6B">Sortuj</text>
+    <path d="M1330 178 l8 8 l8 -8" fill="none" stroke="#8A7B6B" stroke-width="2"/>
+  </g>
+
+  <!-- Type filter chips -->
+  <text x="80" y="252" font-size="14" font-weight="500" fill="#8A7B6B">Typ sauny</text>
+  <g font-size="14">
+    <rect x="80" y="264" width="118" height="36" rx="18" fill="#B0613B"/>
+    <text x="139" y="287" fill="#FDFBF6" text-anchor="middle">Fińska / sucha</text>
+    <rect x="208" y="264" width="86" height="36" rx="18" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="251" y="287" fill="#3B2F26" text-anchor="middle">Parowa</text>
+    <rect x="304" y="264" width="98" height="36" rx="18" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="353" y="287" fill="#3B2F26" text-anchor="middle">Biosauna</text>
+    <rect x="412" y="264" width="78" height="36" rx="18" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="451" y="287" fill="#3B2F26" text-anchor="middle">Solna</text>
+    <rect x="500" y="264" width="92" height="36" rx="18" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="546" y="287" fill="#3B2F26" text-anchor="middle">Ziołowa</text>
+    <rect x="602" y="264" width="98" height="36" rx="18" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="651" y="287" fill="#3B2F26" text-anchor="middle">Infrared</text>
+    <rect x="710" y="264" width="134" height="36" rx="18" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="777" y="287" fill="#3B2F26" text-anchor="middle">Jacuzzi / basen</text>
+  </g>
+
+  <!-- Temperature slider box -->
+  <g>
+    <rect x="80" y="324" width="1280" height="118" rx="14" fill="#FFFEFB" stroke="#E7DECF"/>
+    <path d="M104 352 v18 a6 6 0 1 0 6 0 v-18 a3 3 0 0 0 -6 0z" fill="none" stroke="#B0613B" stroke-width="2"/>
+    <text x="124" y="360" font-size="15" font-weight="500" fill="#3B2F26">Temperatura sauny</text>
+    <text x="1336" y="360" font-size="15" font-weight="600" fill="#B0613B" text-anchor="end" font-family="ui-monospace, monospace">60–110 °C</text>
+
+    <!-- track -->
+    <rect x="104" y="384" width="1232" height="6" rx="3" fill="#EFE7DA"/>
+    <rect x="430" y="384" width="600" height="6" rx="3" fill="#B0613B"/>
+    <circle cx="430" cy="387" r="11" fill="#FFFEFB" stroke="#B0613B" stroke-width="2"/>
+    <circle cx="1030" cy="387" r="11" fill="#FFFEFB" stroke="#B0613B" stroke-width="2"/>
+    <text x="104" y="418" font-size="12" fill="#8A7B6B">10 °C</text>
+    <text x="1336" y="418" font-size="12" fill="#8A7B6B" text-anchor="end">120 °C</text>
+  </g>
+
+  <!-- Results count -->
+  <text x="80" y="488" font-size="15" fill="#8A7B6B">Znaleziono <tspan font-weight="600" fill="#3B2F26">6</tspan> saunariów</text>
+
+  <!-- ===== CARD 1: Wrocławskie Centrum SPA ===== -->
+  <g>
+    <rect x="80" y="508" width="392" height="500" rx="16" fill="#FFFEFB" stroke="#E7DECF"/>
+    <rect x="80" y="508" width="392" height="150" rx="16" fill="#9A6A4A"/>
+    <rect x="80" y="630" width="392" height="28" fill="#FFFEFB" opacity="0"/>
+    <!-- badges row -->
+    <rect x="100" y="678" width="118" height="28" rx="14" fill="#EFE7DA"/>
+    <text x="159" y="697" font-size="12" fill="#3B2F26" text-anchor="middle">Stare Miasto</text>
+    <rect x="226" y="678" width="76" height="28" rx="14" fill="#FBF7F0" stroke="#E7DECF"/>
+    <text x="264" y="697" font-size="12" fill="#3B2F26" text-anchor="middle">8 saun</text>
+    <!-- status pill -->
+    <rect x="356" y="678" width="96" height="28" rx="14" fill="#E7F1EC" stroke="#2E7657"/>
+    <circle cx="374" cy="692" r="4" fill="#2E7657"/>
+    <text x="408" y="697" font-size="12" font-weight="500" fill="#2E7657" text-anchor="middle">Otwarte</text>
+    <!-- title -->
+    <text x="100" y="742" font-family="Fraunces, serif" font-size="23" font-weight="600" fill="#3B2F26">Wrocławskie Centrum SPA</text>
+    <!-- meta -->
+    <text x="124" y="780" font-size="14" fill="#8A7B6B">ul. Teatralna 10–12, Wrocław</text>
+    <circle cx="106" cy="776" r="2.5" fill="#B0613B"/>
+    <text x="124" y="808" font-size="14" fill="#8A7B6B">Pon – Niedz: 10:00 – 24:00</text>
+    <text x="124" y="838" font-size="14" fill="#8A7B6B">Przyjazne LGBT+</text>
+    <rect x="252" y="828" width="13" height="13" rx="6.5" fill="#e40303"/>
+    <rect x="270" y="828" width="13" height="13" rx="6.5" fill="#ff8c00"/>
+    <rect x="288" y="828" width="13" height="13" rx="6.5" fill="#ffed00"/>
+    <rect x="306" y="828" width="13" height="13" rx="6.5" fill="#008026"/>
+    <rect x="324" y="828" width="13" height="13" rx="6.5" fill="#004dff"/>
+    <text x="346" y="839" font-size="12" font-weight="500" fill="#3B2F26">W pełni przyjazne</text>
+    <!-- next ceremony -->
+    <rect x="100" y="858" width="352" height="64" rx="10" fill="#B0613B" fill-opacity="0.08"/>
+    <text x="118" y="884" font-size="13" fill="#8A7B6B">Najbliższa ceremonia</text>
+    <text x="118" y="906" font-size="15" font-weight="600" fill="#3B2F26">Seans na życzenie · 19:00</text>
+    <text x="434" y="897" font-size="14" font-weight="600" fill="#B0613B" text-anchor="end">za 42 min</text>
+    <!-- footer -->
+    <text x="100" y="966" font-size="14" font-weight="500" fill="#B0613B">Zobacz szczegóły  →</text>
+  </g>
+
+  <!-- ===== CARD 2: Aquapark Wrocław ===== -->
+  <g>
+    <rect x="524" y="508" width="392" height="500" rx="16" fill="#FFFEFB" stroke="#E7DECF"/>
+    <rect x="524" y="508" width="392" height="150" rx="16" fill="#8C6244"/>
+    <rect x="544" y="678" width="138" height="28" rx="14" fill="#EFE7DA"/>
+    <text x="613" y="697" font-size="12" fill="#3B2F26" text-anchor="middle">Borowska / Gaj</text>
+    <rect x="690" y="678" width="80" height="28" rx="14" fill="#FBF7F0" stroke="#E7DECF"/>
+    <text x="730" y="697" font-size="12" fill="#3B2F26" text-anchor="middle">12 saun</text>
+    <rect x="800" y="678" width="96" height="28" rx="14" fill="#E7F1EC" stroke="#2E7657"/>
+    <circle cx="818" cy="692" r="4" fill="#2E7657"/>
+    <text x="852" y="697" font-size="12" font-weight="500" fill="#2E7657" text-anchor="middle">Otwarte</text>
+    <text x="544" y="742" font-family="Fraunces, serif" font-size="23" font-weight="600" fill="#3B2F26">Aquapark Wrocław</text>
+    <text x="568" y="780" font-size="14" fill="#8A7B6B">ul. Borowska 99, Wrocław</text>
+    <circle cx="550" cy="776" r="2.5" fill="#B0613B"/>
+    <text x="568" y="808" font-size="14" fill="#8A7B6B">Pon – Niedz: 08:00 – 23:00</text>
+    <text x="568" y="838" font-size="14" fill="#8A7B6B">Przyjazne LGBT+</text>
+    <rect x="696" y="828" width="13" height="13" rx="6.5" fill="#e40303"/>
+    <rect x="714" y="828" width="13" height="13" rx="6.5" fill="#ff8c00"/>
+    <rect x="732" y="828" width="13" height="13" rx="6.5" fill="#ffed00"/>
+    <rect x="750" y="828" width="13" height="13" rx="6.5" fill="#008026"/>
+    <rect x="768" y="828" width="13" height="13" rx="6.5" fill="#FBF7F0" stroke="#E7DECF" stroke-width="1.5"/>
+    <text x="790" y="839" font-size="12" font-weight="500" fill="#3B2F26">Bardzo przyjazne</text>
+    <rect x="544" y="858" width="352" height="64" rx="10" fill="#B0613B" fill-opacity="0.08"/>
+    <text x="562" y="884" font-size="13" fill="#8A7B6B">Najbliższa ceremonia</text>
+    <text x="562" y="906" font-size="15" font-weight="600" fill="#3B2F26">Ceremonia zapachowa · 17:00</text>
+    <text x="878" y="897" font-size="14" font-weight="600" fill="#B0613B" text-anchor="end">za 8 min</text>
+    <text x="544" y="966" font-size="14" font-weight="500" fill="#B0613B">Zobacz szczegóły  →</text>
+  </g>
+
+  <!-- ===== CARD 3: Centrum Ślęza ===== -->
+  <g>
+    <rect x="968" y="508" width="392" height="500" rx="16" fill="#FFFEFB" stroke="#E7DECF"/>
+    <rect x="968" y="508" width="392" height="150" rx="16" fill="#7C5A40"/>
+    <rect x="988" y="678" width="150" height="28" rx="14" fill="#EFE7DA"/>
+    <text x="1063" y="697" font-size="12" fill="#3B2F26" text-anchor="middle">Pod Wrocławiem</text>
+    <rect x="1146" y="678" width="76" height="28" rx="14" fill="#FBF7F0" stroke="#E7DECF"/>
+    <text x="1184" y="697" font-size="12" fill="#3B2F26" text-anchor="middle">5 saun</text>
+    <rect x="1244" y="678" width="112" height="28" rx="14" fill="#FBE9E9" stroke="#D64545"/>
+    <circle cx="1264" cy="692" r="4" fill="#D64545"/>
+    <text x="1304" y="697" font-size="12" font-weight="500" fill="#D64545" text-anchor="middle">Zamknięte</text>
+    <text x="988" y="742" font-family="Fraunces, serif" font-size="23" font-weight="600" fill="#3B2F26">Centrum Ślęza</text>
+    <text x="1012" y="780" font-size="14" fill="#8A7B6B">ul. Sportowa 1, Ślęza</text>
+    <circle cx="994" cy="776" r="2.5" fill="#B0613B"/>
+    <text x="1012" y="808" font-size="14" fill="#8A7B6B">Pon – Pt: 15:00 – 22:00</text>
+    <text x="1012" y="838" font-size="14" fill="#8A7B6B">Przyjazne LGBT+</text>
+    <rect x="1140" y="828" width="13" height="13" rx="6.5" fill="#e40303"/>
+    <rect x="1158" y="828" width="13" height="13" rx="6.5" fill="#ff8c00"/>
+    <rect x="1176" y="828" width="13" height="13" rx="6.5" fill="#ffed00"/>
+    <rect x="1194" y="828" width="13" height="13" rx="6.5" fill="#008026"/>
+    <rect x="1212" y="828" width="13" height="13" rx="6.5" fill="#FBF7F0" stroke="#E7DECF" stroke-width="1.5"/>
+    <text x="1234" y="839" font-size="12" font-weight="500" fill="#3B2F26">Bardzo przyjazne</text>
+    <rect x="988" y="858" width="352" height="64" rx="10" fill="#B0613B" fill-opacity="0.08"/>
+    <text x="1006" y="884" font-size="13" fill="#8A7B6B">Najbliższa ceremonia</text>
+    <text x="1006" y="906" font-size="15" font-weight="600" fill="#3B2F26">Jutro · Sauna mistrza · 15:30</text>
+    <text x="1322" y="897" font-size="14" font-weight="600" fill="#B0613B" text-anchor="end">jutro</text>
+    <text x="988" y="966" font-size="14" font-weight="500" fill="#B0613B">Zobacz szczegóły  →</text>
+  </g>
+</svg>
