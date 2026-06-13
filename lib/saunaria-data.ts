@@ -686,12 +686,13 @@ export const ZASADY_SAUNOWANIA = [
     ],
   },
   {
-    tytul: "W saunie suchej",
+    tytul: "W środku sauny",
     punkty: [
       "Zaczynaj od najniższej ławki, stopniowo przechodząc wyżej.",
       "Podłóż ręcznik pod każdą część ciała mającą kontakt z drewnem.",
       "Nie przebywaj w saunie dłużej niż 15 minut.",
       "Chwilę przed wyjściem usiądź, jeśli leżałeś.",
+      "Do łaźni, czyli saun tureckich, nie wnosimy żadnych tekstyliów.",
     ],
   },
   {
