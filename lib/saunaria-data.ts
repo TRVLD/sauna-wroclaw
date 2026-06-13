@@ -230,6 +230,55 @@ export const SAUNARIA: Saunarium[] = [
         wilgotnosc: "100%",
         cechy: ["Powietrze nasycane koncentratami (eukaliptus, mięta, zioła).", "Wzmacnia efekt inhalacji."],
       },
+      {
+        nazwa: "Basen Thalasso",
+        typ: "Jacuzzi / basen",
+        strefa: "Wewnętrzna",
+        temperatura: "33 °C",
+        wilgotnosc: "100%",
+        cechy: [
+          "Woda o składzie odwzorowującym właściwości Morza Martwego.",
+          "Relaksujący masaż wodny poprawiający samopoczucie.",
+          "Słona woda korzystna dla skóry, mięśni i dróg oddechowych.",
+          "Głębokość maksymalna 0,95 m.",
+        ],
+      },
+      {
+        nazwa: "Basen Onsen",
+        typ: "Jacuzzi / basen",
+        strefa: "Zewnętrzna (całoroczny)",
+        temperatura: "32 °C",
+        wilgotnosc: "100%",
+        cechy: [
+          "Zewnętrzna niecka 8×12 m wkomponowana w ogród saunowy.",
+          "Anatomiczne siedziska z dyszami do hydromasażu.",
+          "Dojście przez bezpieczną, przeszkloną śluzę wodną.",
+          "Głębokość maksymalna 1,30 m.",
+        ],
+      },
+      {
+        nazwa: "Basen schładzający",
+        typ: "Jacuzzi / basen",
+        strefa: "Wewnętrzna",
+        temperatura: "12–15 °C",
+        wilgotnosc: "100%",
+        cechy: [
+          "Niecka z lodowatą wodą tuż przy wyjściach z kabin saunowych.",
+          "Szybko obniża temperaturę ciała i zamyka pory po seansie.",
+          "Głębokość maksymalna 1,20 m.",
+        ],
+      },
+      {
+        nazwa: "Jacuzzi pod Gwiazdami",
+        typ: "Jacuzzi / basen",
+        strefa: "Zewnętrzne (całoroczne)",
+        temperatura: "35–37 °C",
+        wilgotnosc: "100%",
+        cechy: [
+          "Wanna z hydromasażem na świeżym powietrzu w ogrodzie SPA.",
+          "Intymna, bąbelkowa kąpiel z widokiem na niebo (popularna wieczorami).",
+        ],
+      },
     ],
     ceremonie: harmonogram((dzien) => {
       const wcenie = [
