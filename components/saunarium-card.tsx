@@ -3,6 +3,7 @@
 import { type DzienTygodnia, type Saunarium } from "@/lib/saunaria-data"
 import { najblizszaCeremonia, formatZaIle } from "@/lib/ceremony-utils"
 import { LicznikObiektu } from "./licznik-obiektu"
+import { RatingLGBT } from "./rating-lgbt"
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { MapPin, Clock, Sparkles, ArrowRight } from "lucide-react"
@@ -58,6 +59,10 @@ export function SaunariumCard({ saunarium, dzisiaj, terazMin, czasGotowy, onOtwo
           <span className="flex items-start gap-1.5">
             <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
             {s.godzinyTekst}
+          </span>
+          <span className="mt-0.5 flex items-center gap-1.5">
+            <span className="text-foreground/80">Przyjazne LGBT+</span>
+            <RatingLGBT ocena={s.ratingLGBT} />
           </span>
         </div>
 

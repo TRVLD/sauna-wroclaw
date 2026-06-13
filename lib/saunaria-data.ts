@@ -55,6 +55,8 @@ export interface Saunarium {
   zarzadca: string
   adres: string
   dzielnica: string
+  // Ocena przyjazności miejsca dla osób LGBT+ w skali 1–5 (na podstawie opinii społeczności).
+  ratingLGBT: number
   lat: number
   lng: number
   godzinyTekst: string
@@ -98,6 +100,7 @@ export const SAUNARIA: Saunarium[] = [
     zarzadca: "Wrocławski Park Wodny S.A.",
     adres: "ul. Borowska 99, 50-558 Wrocław",
     dzielnica: "Borowska / Gaj",
+    ratingLGBT: 4,
     lat: 51.0886,
     lng: 17.0305,
     godzinyTekst: "Pon – Niedz: 08:00 – 23:00 (ogród i baseny do 22:40)",
@@ -303,6 +306,7 @@ export const SAUNARIA: Saunarium[] = [
     zarzadca: "Wrocławskie Centrum SPA Sp. z o.o.",
     adres: "ul. Teatralna 10-12, 50-055 Wrocław",
     dzielnica: "Stare Miasto",
+    ratingLGBT: 5,
     lat: 51.1062,
     lng: 17.0345,
     godzinyTekst: "Pon – Niedz: 10:00 – 24:00",
@@ -419,6 +423,7 @@ export const SAUNARIA: Saunarium[] = [
     zarzadca: "WCT Spartan Wrocław",
     adres: "ul. Wejherowska 34, 54-239 Wrocław",
     dzielnica: "Fabryczna / Pilczyce",
+    ratingLGBT: 1,
     lat: 51.1275,
     lng: 16.9881,
     godzinyTekst: "Pon – Niedz: 07:00 – 22:00 (środy od 17:00 tylko dla kobiet)",
@@ -479,6 +484,7 @@ export const SAUNARIA: Saunarium[] = [
     zarzadca: "Centrum Ślęza",
     adres: "ul. Błękitna 2, 55-040 Ślęza (Bielany Wrocławskie)",
     dzielnica: "Pod Wrocławiem",
+    ratingLGBT: 4,
     lat: 51.0392,
     lng: 16.9744,
     godzinyTekst: "Pon – Pt: 15:00 – 22:00, Sob – Niedz: 12:00 – 22:00",
@@ -541,6 +547,7 @@ export const SAUNARIA: Saunarium[] = [
     zarzadca: "Wrocławski Park Wodny S.A.",
     adres: "ul. Polna 10, 55-010 Wrocław",
     dzielnica: "Brochów",
+    ratingLGBT: 3,
     lat: 51.0778,
     lng: 17.0792,
     godzinyTekst: "Pon – Pt: 14:00 – 22:00, Sob – Niedz: 08:00 – 22:00 (strefę opuścić do 21:40)",
@@ -603,6 +610,7 @@ export const SAUNARIA: Saunarium[] = [
     zarzadca: "Wrocławski Park Wodny S.A.",
     adres: "ul. Wilanowska 29, 51-206 Wrocław",
     dzielnica: "Psie Pole / Zakrzów",
+    ratingLGBT: 3,
     lat: 51.1555,
     lng: 17.1189,
     godzinyTekst: "Pon – Pt: 14:00 – 22:00, Sob – Niedz: 08:00 – 22:00 (strefę opuścić do 21:40)",
