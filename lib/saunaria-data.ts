@@ -41,6 +41,14 @@ export interface Ceremonia {
   uwaga?: string
 }
 
+export interface ZakresGodzin {
+  od: string // "HH:MM"
+  do: string // "HH:MM" ("24:00" = północ)
+}
+
+// Godziny otwarcia obiektu dla każdego dnia tygodnia (null = nieczynne danego dnia).
+export type GodzinyOtwarcia = Record<DzienTygodnia, ZakresGodzin | null>
+
 export interface Saunarium {
   id: string
   nazwa: string
@@ -50,6 +58,7 @@ export interface Saunarium {
   lat: number
   lng: number
   godzinyTekst: string
+  godzinyOtwarcia: GodzinyOtwarcia
   opis: string
   zasady: string[]
   infrastruktura: string[]
@@ -71,6 +80,17 @@ function harmonogram(fn: (dzien: DzienTygodnia) => Ceremonia[]): Record<DzienTyg
   return out
 }
 
+const POWSZEDNIE = DNI_TYGODNIA.slice(0, 5)
+const WEEKEND = DNI_TYGODNIA.slice(5)
+
+// Buduje godziny otwarcia z prostej specyfikacji (które dni → jaki zakres).
+function godzinyOtw(spec: { dni: readonly DzienTygodnia[]; od: string; do: string }[]): GodzinyOtwarcia {
+  const out = {} as GodzinyOtwarcia
+  for (const d of DNI_TYGODNIA) out[d] = null
+  for (const s of spec) for (const d of s.dni) out[d] = { od: s.od, do: s.do }
+  return out
+}
+
 export const SAUNARIA: Saunarium[] = [
   {
     id: "aquapark_borowska",
@@ -81,6 +101,7 @@ export const SAUNARIA: Saunarium[] = [
     lat: 51.0886,
     lng: 17.0305,
     godzinyTekst: "Pon – Niedz: 08:00 – 23:00 (ogród i baseny do 22:40)",
+    godzinyOtwarcia: godzinyOtw([{ dni: DNI_TYGODNIA, od: "08:00", do: "23:00" }]),
     opis:
       "Największy obiekt w mieście — ponad 20 saun (fińskie, łaźnie parowe, biosauny, baseny Thalasso) oraz rozbudowana strefa zewnętrzna z ogrodem saunowym.",
     zasady: [
@@ -236,6 +257,7 @@ export const SAUNARIA: Saunarium[] = [
     lat: 51.1062,
     lng: 17.0345,
     godzinyTekst: "Pon – Niedz: 10:00 – 24:00",
+    godzinyOtwarcia: godzinyOtw([{ dni: DNI_TYGODNIA, od: "10:00", do: "24:00" }]),
     opis:
       "Zabytkowy, klimatyczny obiekt w samym centrum. Sauny suche, łaźnie parowe, seanse zapachowe oraz historyczny basen z 1897 roku.",
     zasady: [
@@ -351,6 +373,7 @@ export const SAUNARIA: Saunarium[] = [
     lat: 51.1275,
     lng: 16.9881,
     godzinyTekst: "Pon – Niedz: 07:00 – 22:00 (środy od 17:00 tylko dla kobiet)",
+    godzinyOtwarcia: godzinyOtw([{ dni: DNI_TYGODNIA, od: "07:00", do: "22:00" }]),
     opis: "Kameralna strefa (sauna fińska, parowa, infrared) przy krytej pływalni na zachodzie miasta.",
     zasady: [
       "Strefa nietekstylna — wymagany naturalny ręcznik lub prześcieradło.",
@@ -410,6 +433,10 @@ export const SAUNARIA: Saunarium[] = [
     lat: 51.0392,
     lng: 16.9744,
     godzinyTekst: "Pon – Pt: 15:00 – 22:00, Sob – Niedz: 12:00 – 22:00",
+    godzinyOtwarcia: godzinyOtw([
+      { dni: POWSZEDNIE, od: "15:00", do: "22:00" },
+      { dni: WEEKEND, od: "12:00", do: "22:00" },
+    ]),
     opis:
       "Ceniony obiekt z profesjonalnymi ceremoniami zapachowymi, strefą beztekstylną, ogrodem i bogatą infrastrukturą schładzania.",
     zasady: ["Strefa poprawności saunowej — saunowanie bez strojów tekstylnych."],
@@ -468,6 +495,10 @@ export const SAUNARIA: Saunarium[] = [
     lat: 51.0778,
     lng: 17.0792,
     godzinyTekst: "Pon – Pt: 14:00 – 22:00, Sob – Niedz: 08:00 – 22:00 (strefę opuścić do 21:40)",
+    godzinyOtwarcia: godzinyOtw([
+      { dni: POWSZEDNIE, od: "14:00", do: "22:00" },
+      { dni: WEEKEND, od: "08:00", do: "22:00" },
+    ]),
     opis: "Kameralna, osiedlowa strefa z saunami fińskimi, łaźnią parową, tężnią solną i wydzieloną strefą kobiecą.",
     zasady: [
       "Strefa wyłącznie dla osób pełnoletnich, całkowicie beztekstylna.",
@@ -526,6 +557,10 @@ export const SAUNARIA: Saunarium[] = [
     lat: 51.1555,
     lng: 17.1189,
     godzinyTekst: "Pon – Pt: 14:00 – 22:00, Sob – Niedz: 08:00 – 22:00 (strefę opuścić do 21:40)",
+    godzinyOtwarcia: godzinyOtw([
+      { dni: POWSZEDNIE, od: "14:00", do: "22:00" },
+      { dni: WEEKEND, od: "08:00", do: "22:00" },
+    ]),
     opis: "Nowoczesna, kameralna strefa relaksu na Psim Polu — sauny fińskie i parowe w klimacie wyciszenia.",
     zasady: [
       "Strefa wyłącznie dla osób pełnoletnich (18+) — oaza ciszy.",
