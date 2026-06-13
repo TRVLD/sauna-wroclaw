@@ -1,18 +1,20 @@
 "use client"
 
-import { useMemo, useState } from "react"
+import { useEffect, useMemo, useRef, useState } from "react"
 import {
   SAUNARIA,
   TYPY_SAUN,
   TEMP_MIN,
   TEMP_MAX,
   saunaWZakresie,
+  type Sauna,
   type Saunarium,
   type TypSauny,
 } from "@/lib/saunaria-data"
 import { useTerazInfo } from "@/hooks/use-teraz"
 import { SaunariumCard } from "./saunarium-card"
 import { SaunariumDialog } from "./saunarium-dialog"
+import { SaunaDialog } from "./sauna-dialog"
 import { Input } from "@/components/ui/input"
 import { Badge } from "@/components/ui/badge"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
@@ -33,10 +35,62 @@ export function SaunariaExplorer() {
   const [wybrane, setWybrane] = useState<Saunarium | null>(null)
   const [open, setOpen] = useState(false)
 
+  // Dynamiczne tagi saun dopasowanych temperaturą (pojawiają się po dotknięciu suwaka).
+  const [suwakDotkniety, setSuwakDotkniety] = useState(false)
+  const [tagiWidoczne, setTagiWidoczne] = useState(false)
+  const [wybranaSauna, setWybranaSauna] = useState<{ sauna: Sauna; saunarium: Saunarium } | null>(null)
+  const [openSauna, setOpenSauna] = useState(false)
+  const timerUkrycia = useRef<ReturnType<typeof setTimeout> | null>(null)
+
   const tempAktywna = zakresTemp[0] !== TEMP_MIN || zakresTemp[1] !== TEMP_MAX
 
   function przelaczTyp(t: TypSauny) {
     setTypFiltr((prev) => (prev.includes(t) ? prev.filter((x) => x !== t) : [...prev, t]))
+  }
+
+  function anulujTimer() {
+    if (timerUkrycia.current) {
+      clearTimeout(timerUkrycia.current)
+      timerUkrycia.current = null
+    }
+  }
+
+  // Dotknięcie / przeciągnięcie suwaka — pokaż tagi i zatrzymaj odliczanie ukrycia.
+  function aktywujTagi() {
+    anulujTimer()
+    setSuwakDotkniety(true)
+    setTagiWidoczne(true)
+  }
+
+  // Kursor wszedł w obszar „Temperatura sauny" — pokaż tagi (jeśli suwak był już dotykany).
+  function wejscieWObszar() {
+    anulujTimer()
+    if (suwakDotkniety) setTagiWidoczne(true)
+  }
+
+  // Kursor opuścił obszar — ukryj tagi po 3 sekundach.
+  function wyjscieZObszaru() {
+    anulujTimer()
+    timerUkrycia.current = setTimeout(() => setTagiWidoczne(false), 3000)
+  }
+
+  useEffect(() => () => anulujTimer(), [])
+
+  // Sauny dopasowane do aktualnego zakresu temperatury (z odniesieniem do obiektu).
+  const dopasowaneSauny = useMemo(() => {
+    const [tMin, tMax] = zakresTemp
+    const lista: { sauna: Sauna; saunarium: Saunarium }[] = []
+    for (const s of SAUNARIA) {
+      for (const x of s.sauny) {
+        if (saunaWZakresie(x, tMin, tMax)) lista.push({ sauna: x, saunarium: s })
+      }
+    }
+    return lista
+  }, [zakresTemp])
+
+  function otworzSaune(poz: { sauna: Sauna; saunarium: Saunarium }) {
+    setWybranaSauna(poz)
+    setOpenSauna(true)
   }
 
   const wyniki = useMemo(() => {
@@ -160,8 +214,12 @@ export function SaunariaExplorer() {
         })}
       </div>
 
-      {/* Suwak temperatury */}
-      <div className="mb-4 rounded-xl border border-border bg-card p-4">
+      {/* Suwak temperatury + dynamiczne tagi dopasowanych saun */}
+      <div
+        className="mb-4 rounded-xl border border-border bg-card p-4"
+        onMouseEnter={wejscieWObszar}
+        onMouseLeave={wyjscieZObszaru}
+      >
         <div className="mb-3 flex items-center justify-between gap-3">
           <span className="flex items-center gap-2 text-sm font-medium text-foreground">
             <Thermometer className="h-4 w-4 text-primary" aria-hidden="true" />
@@ -171,18 +229,55 @@ export function SaunariaExplorer() {
             {zakresTemp[0]}–{zakresTemp[1]} °C
           </span>
         </div>
-        <Slider
-          value={zakresTemp}
-          onValueChange={(v) => setZakresTemp([v[0], v[1]] as [number, number])}
-          min={TEMP_MIN}
-          max={TEMP_MAX}
-          step={5}
-          aria-label="Zakres temperatury sauny"
-        />
+        <div onPointerDown={aktywujTagi}>
+          <Slider
+            value={zakresTemp}
+            onValueChange={(v) => {
+              setZakresTemp([v[0], v[1]] as [number, number])
+              aktywujTagi()
+            }}
+            min={TEMP_MIN}
+            max={TEMP_MAX}
+            step={5}
+            aria-label="Zakres temperatury sauny"
+          />
+        </div>
         <div className="mt-2 flex justify-between text-xs text-muted-foreground">
           <span>{TEMP_MIN} °C</span>
           <span>{TEMP_MAX} °C</span>
         </div>
+
+        {/* Tagi dopasowanych saun — pojawiają się po dotknięciu suwaka, znikają 3 s po opuszczeniu obszaru. */}
+        {tagiWidoczne && (
+          <div className="mt-4 border-t border-border pt-3">
+            <p className="mb-2 text-xs text-muted-foreground">
+              {dopasowaneSauny.length > 0 ? (
+                <>
+                  Pasujące sauny (<span className="font-medium text-foreground">{dopasowaneSauny.length}</span>) —
+                  kliknij, aby zobaczyć szczegóły:
+                </>
+              ) : (
+                "Brak saun w tym zakresie temperatury."
+              )}
+            </p>
+            <div className="flex max-h-[4.75rem] flex-wrap gap-1.5 overflow-hidden">
+              {dopasowaneSauny.map((poz, i) => (
+                <button
+                  key={`${poz.saunarium.id}-${poz.sauna.nazwa}-${i}`}
+                  type="button"
+                  onClick={() => otworzSaune(poz)}
+                  title={`${poz.sauna.nazwa} · ${poz.saunarium.nazwa}`}
+                  className="group inline-flex items-center gap-1.5 rounded-full border border-primary/30 bg-primary/5 px-3 py-1 text-sm text-foreground transition-colors hover:border-primary hover:bg-primary hover:text-primary-foreground"
+                >
+                  <span className="font-medium">{poz.sauna.nazwa}</span>
+                  <span className="text-xs text-muted-foreground transition-colors group-hover:text-primary-foreground/90">
+                    {poz.sauna.temperatura}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
 
       <div className="mb-6 flex flex-wrap items-center gap-3">
@@ -244,6 +339,8 @@ export function SaunariaExplorer() {
         terazMin={teraz.minuty}
         czasGotowy={teraz.gotowe}
       />
+
+      <SaunaDialog pozycja={wybranaSauna} open={openSauna} onOpenChange={setOpenSauna} />
     </section>
   )
 }
