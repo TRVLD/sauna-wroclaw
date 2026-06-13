@@ -321,7 +321,7 @@ export const SAUNARIA: Saunarium[] = [
     infrastruktura: [
       "Prysznice schładzające z zimną wodą",
       "Historyczny basen z 1897 roku",
-      "Strefa wypoczynku z ceremoniami prowadzonymi przez saunamistrzów",
+      "Strefa wypoczynku z ceremoniami prowadzonymi przez saunamistrz��w",
     ],
     sauny: [
       {
@@ -683,6 +683,7 @@ export const ZASADY_SAUNOWANIA = [
       "Załatw potrzeby fizjologiczne, zdejmij biżuterię i zegarek.",
       "Dokładnie umyj całe ciało wodą z mydłem i wytrzyj do sucha.",
       "Upewnij się, że nie masz zdrowotnych przeciwwskazań.",
+      "Zostawiamy obuwie na zewnątrz oraz nie wnosimy napojów.",
     ],
   },
   {
