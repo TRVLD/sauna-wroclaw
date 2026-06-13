@@ -6,7 +6,7 @@ import { LicznikObiektu } from "./licznik-obiektu"
 import { RatingLGBT } from "./rating-lgbt"
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { MapPin, Clock, Sparkles, ArrowRight } from "lucide-react"
+import { MapPin, Clock, Heart, Sparkles, ArrowRight } from "lucide-react"
 
 interface Props {
   saunarium: Saunarium
@@ -60,9 +60,12 @@ export function SaunariumCard({ saunarium, dzisiaj, terazMin, czasGotowy, onOtwo
             <Clock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
             {s.godzinyTekst}
           </span>
-          <span className="mt-0.5 flex items-center gap-1.5">
-            <span className="text-foreground/80">Przyjazne LGBT+</span>
-            <RatingLGBT ocena={s.ratingLGBT} />
+          <span className="flex items-start gap-1.5">
+            <Heart className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
+            <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              Przyjazne LGBT+
+              <RatingLGBT ocena={s.ratingLGBT} />
+            </span>
           </span>
         </div>
 

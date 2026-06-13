@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge"
 import { Separator } from "@/components/ui/separator"
 import { HarmonogramCeremonii } from "./harmonogram-ceremonii"
 import { RatingLGBT } from "./rating-lgbt"
-import { MapPin, Clock, Thermometer, Droplets, Info, ShieldCheck, Sparkles } from "lucide-react"
+import { MapPin, Clock, Heart, Thermometer, Droplets, Info, ShieldCheck, Sparkles } from "lucide-react"
 
 const IKONA_TYPU: Record<TypSauny, string> = {
   "Fińska / sucha": "🔥",
@@ -54,9 +54,12 @@ export function SaunariumDialog({ saunarium, open, onOpenChange, dzisiaj, terazM
             <Clock className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
             <span>{s.godzinyTekst}</span>
           </p>
-          <p className="flex items-center gap-2 text-foreground/90">
-            <span className="text-foreground/80">Przyjazne LGBT+</span>
-            <RatingLGBT ocena={s.ratingLGBT} />
+          <p className="flex items-start gap-2 text-foreground/90">
+            <Heart className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+            <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+              Przyjazne LGBT+
+              <RatingLGBT ocena={s.ratingLGBT} />
+            </span>
           </p>
         </div>
 
