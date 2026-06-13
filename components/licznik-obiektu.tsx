@@ -41,14 +41,14 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
       className={`inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm transition-colors ${
         otwarte
           ? "border-accent/40 bg-accent/10 text-accent"
-          : "border-border bg-muted text-muted-foreground"
+          : "border-destructive/40 bg-destructive/10 text-destructive"
       }`}
       title={`${slowoStanu} · ${akcja} ${czas} (godz:min)`}
       aria-label={`Obiekt ${otwarte ? "otwarty" : "zamknięty"} — ${akcja} ${czas} godzin i minut`}
     >
       <span
         className={`relative flex h-2 w-2 shrink-0 items-center justify-center ${
-          otwarte ? "text-accent" : "text-muted-foreground"
+          otwarte ? "text-accent" : "text-destructive"
         }`}
         aria-hidden="true"
       >
