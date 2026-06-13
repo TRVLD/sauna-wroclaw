@@ -321,7 +321,7 @@ export const SAUNARIA: Saunarium[] = [
     infrastruktura: [
       "Prysznice schładzające z zimną wodą",
       "Historyczny basen z 1897 roku",
-      "Strefa wypoczynku z ceremoniami prowadzonymi przez saunamistrz��w",
+      "Strefa wypoczynku, ceremonie prowadzone przez saunamistrzów",
     ],
     sauny: [
       {
