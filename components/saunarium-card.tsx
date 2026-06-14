@@ -36,7 +36,7 @@ export function SaunariumCard({ saunarium, dzisiaj, terazMin, czasGotowy, onOtwo
     >
       <div className="flex flex-1 flex-col p-5">
         <div className="mb-3 flex items-start justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex flex-col items-start gap-2">
             <Badge variant="secondary" className="text-xs">
               {s.dzielnica}
             </Badge>
