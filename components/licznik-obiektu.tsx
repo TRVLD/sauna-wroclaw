@@ -23,7 +23,7 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
 
   return (
     <span
-      className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm ${
+      className={`group/licznik inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm ${
         otwarte
           ? "border-accent/40 bg-accent/10 text-accent"
           : "border-destructive/40 bg-destructive/10 text-destructive"
@@ -42,10 +42,16 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
         )}
         <span className="relative inline-flex h-2 w-2 rounded-full bg-current" />
       </span>
-      {/* Domyślnie status, po najechaniu na kartę — odliczanie */}
-      <span className="font-medium group-hover:hidden">{slowoStanu}</span>
-      <span className="hidden font-medium text-foreground group-hover:inline">
-        {akcja} <span className="font-mono font-semibold tabular-nums">{czas}</span>
+      {/* Oba teksty leżą w tej samej komórce siatki, więc znacznik ma stałą
+          szerokość (nie przesuwa karty). Po najechaniu na znacznik zamieniamy
+          tylko ich widoczność — czysty CSS, bez stanu. */}
+      <span className="grid">
+        <span className="col-start-1 row-start-1 font-medium group-hover/licznik:invisible">
+          {slowoStanu}
+        </span>
+        <span className="invisible col-start-1 row-start-1 font-medium text-foreground group-hover/licznik:visible">
+          {akcja} <span className="font-mono font-semibold tabular-nums">{czas}</span>
+        </span>
       </span>
     </span>
   )
