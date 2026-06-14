@@ -4,7 +4,7 @@ import { DNI_TYGODNIA, type DzienTygodnia, type Saunarium } from "@/lib/saunaria
 import { minutyZGodziny } from "@/lib/ceremony-utils"
 import { Badge } from "@/components/ui/badge"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-import { Coins } from "lucide-react"
+import { Coins, Venus } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 const SKROT: Record<DzienTygodnia, string> = {
@@ -60,6 +60,12 @@ export function HarmonogramCeremonii({ saunarium, dzisiaj, terazMin, czasGotowy 
                     >
                       <span className="font-mono font-medium tabular-nums w-12 shrink-0">{c.godzina}</span>
                       <span className="flex-1 text-foreground/90">{c.nazwa}</span>
+                      {c.uwaga && (
+                        <Badge className="gap-1 bg-red-600 text-white shrink-0 hover:bg-red-600">
+                          <Venus className="h-3 w-3" aria-hidden="true" />
+                          {c.uwaga}
+                        </Badge>
+                      )}
                       {c.platne && (
                         <Badge variant="outline" className="gap-1 text-xs shrink-0">
                           <Coins className="h-3 w-3" aria-hidden="true" />

@@ -35,17 +35,17 @@ export function SaunariumCard({ saunarium, dzisiaj, terazMin, czasGotowy, onOtwo
       aria-label={`Zobacz szczegóły: ${s.nazwa}`}
     >
       <div className="flex flex-1 flex-col p-5">
-        <div className="mb-3 flex flex-wrap items-center gap-2">
-          <Badge variant="secondary" className="text-xs">
-            {s.dzielnica}
-          </Badge>
-          <Badge variant="outline" className="text-xs">
-            {s.sauny.length} saun
-          </Badge>
-          {/* Licznik — czas do otwarcia / zamknięcia obiektu */}
-          <div className="ml-auto">
-            <LicznikObiektu godziny={s.godzinyOtwarcia} dzien={dzisiaj} terazMin={terazMin} czasGotowy={czasGotowy} />
+        <div className="mb-3 flex items-start justify-between gap-2">
+          <div className="flex flex-col items-start gap-2">
+            <Badge variant="secondary" className="text-xs">
+              {s.dzielnica}
+            </Badge>
+            <Badge variant="outline" className="text-xs">
+              {s.sauny.length} saun
+            </Badge>
           </div>
+          {/* Licznik — czas do otwarcia / zamknięcia obiektu, zawsze w prawym górnym rogu */}
+          <LicznikObiektu godziny={s.godzinyOtwarcia} dzien={dzisiaj} terazMin={terazMin} czasGotowy={czasGotowy} />
         </div>
 
         <h3 className="font-heading text-xl leading-tight text-balance">{s.nazwa}</h3>

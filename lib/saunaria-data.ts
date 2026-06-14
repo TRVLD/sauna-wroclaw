@@ -476,7 +476,13 @@ export const SAUNARIA: Saunarium[] = [
         cechy: ["Ciepło wnika w głąb tkanek i mięśni.", "Wspomaga regenerację po treningu."],
       },
     ],
-    ceremonie: harmonogram(() => godziny(["17:30", "18:30", "19:30", "20:30"], "Ceremonia zapachowa")),
+    ceremonie: harmonogram((dzien) =>
+      godziny(
+        ["17:30", "18:30", "19:30", "20:30"],
+        "Ceremonia zapachowa",
+        dzien === "Środa" ? { uwaga: "Dzień tylko dla kobiet!" } : undefined,
+      ),
+    ),
   },
   {
     id: "centrum_sleza",
