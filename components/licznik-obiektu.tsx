@@ -23,7 +23,7 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm ${
+      className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm ${
         otwarte
           ? "border-accent/40 bg-accent/10 text-accent"
           : "border-destructive/40 bg-destructive/10 text-destructive"
