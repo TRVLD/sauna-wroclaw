@@ -23,7 +23,7 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
 
   return (
     <span
-      className={`group/licznik inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm ${
+      className={`inline-flex items-center gap-1.5 rounded-full border py-1 pl-1.5 pr-2.5 text-xs leading-none shadow-sm ${
         otwarte
           ? "border-accent/40 bg-accent/10 text-accent"
           : "border-destructive/40 bg-destructive/10 text-destructive"
@@ -43,8 +43,8 @@ export function LicznikObiektu({ godziny, dzien, terazMin, czasGotowy }: Props) 
         <span className="relative inline-flex h-2 w-2 rounded-full bg-current" />
       </span>
       {/* Domyślnie status, po najechaniu na kartę — odliczanie */}
-      <span className="font-medium group-hover/licznik:hidden">{slowoStanu}</span>
-      <span className="hidden font-medium text-foreground group-hover/licznik:inline">
+      <span className="font-medium group-hover:hidden">{slowoStanu}</span>
+      <span className="hidden font-medium text-foreground group-hover:inline">
         {akcja} <span className="font-mono font-semibold tabular-nums">{czas}</span>
       </span>
     </span>
