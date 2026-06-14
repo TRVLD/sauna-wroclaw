@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono, Fraunces } from 'next/font/google'
+import { RejestracjaSW } from '@/components/rejestracja-sw'
 import './globals.css'
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
@@ -64,6 +65,7 @@ export default function RootLayout({
     >
       <body className="font-sans antialiased">
         {children}
+        <RejestracjaSW />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

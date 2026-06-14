@@ -1,5 +1,8 @@
 import type { MetadataRoute } from 'next'
 
+// Wymagane przy output: 'export', aby manifest został wygenerowany statycznie.
+export const dynamic = 'force-static'
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Sauny Wrocław — przewodnik po saunariach i ceremoniach',
