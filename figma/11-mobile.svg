@@ -1,0 +1,101 @@
+<svg width="940" height="960" viewBox="0 0 940 960" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>11 — Widoki mobilne</title>
+  <defs>
+    <linearGradient id="mHeroPhoto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A4A2E"/>
+      <stop offset="1" stop-color="#3B2A1E"/>
+    </linearGradient>
+    <linearGradient id="mHeroFade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FBF7F0" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#FBF7F0" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#FBF7F0" stop-opacity="0.30"/>
+    </linearGradient>
+    <clipPath id="phone1"><rect x="40" y="110" width="390" height="800" rx="28"/></clipPath>
+    <clipPath id="phone2"><rect x="510" y="110" width="390" height="800" rx="28"/></clipPath>
+  </defs>
+
+  <rect width="940" height="960" fill="#FBF7F0"/>
+  <text x="40" y="60" font-family="Fraunces, serif" font-size="34" font-weight="600" fill="#3B2F26">Widoki mobilne</text>
+  <text x="40" y="90" font-size="16" fill="#8A7B6B">Hero oraz wyszukiwarka w układzie telefonu (390 px szerokości).</text>
+
+  <!-- ===================== TELEFON 1: HERO ===================== -->
+  <g clip-path="url(#phone1)">
+    <rect x="40" y="110" width="390" height="800" fill="url(#mHeroPhoto)"/>
+    <rect x="40" y="110" width="390" height="800" fill="url(#mHeroFade)"/>
+    <text x="64" y="158" font-family="Fraunces, serif" font-size="18" font-weight="600" fill="#FBF7F0">Saunaria Wrocław</text>
+    <!-- badge -->
+    <rect x="64" y="300" width="300" height="32" rx="16" fill="#FFFEFB" fill-opacity="0.85" stroke="#B0613B" stroke-opacity="0.35"/>
+    <circle cx="84" cy="316" r="5" fill="#B0613B"/>
+    <text x="98" y="321" font-size="13" font-weight="500" fill="#B0613B">Przewodnik po saunach we Wrocławiu</text>
+    <!-- headline -->
+    <text x="64" y="380" font-family="Fraunces, serif" font-size="32" font-weight="600" fill="#3B2F26"><tspan x="64" dy="0">Odkryj najlepsze</tspan><tspan x="64" dy="40">saunaria i sprawdź,</tspan><tspan x="64" dy="40">kiedy zaczyna się</tspan><tspan x="64" dy="40">ceremonia</tspan></text>
+    <!-- subtitle -->
+    <text x="64" y="560" font-size="15" fill="#8A7B6B"><tspan x="64" dy="0">Przeglądaj obiekty, porównuj sauny</tspan><tspan x="64" dy="22">i zobacz na żywo najbliższe seanse.</tspan></text>
+    <!-- buttons stacked -->
+    <rect x="64" y="612" width="300" height="48" rx="10" fill="#B0613B"/>
+    <text x="214" y="642" font-size="15" font-weight="500" fill="#FDFBF6" text-anchor="middle">Znajdź saunarium</text>
+    <rect x="64" y="672" width="300" height="48" rx="10" fill="#FFFEFB" fill-opacity="0.85" stroke="#E7DECF"/>
+    <text x="214" y="702" font-size="15" font-weight="500" fill="#3B2F26" text-anchor="middle">Jak się saunować?</text>
+    <!-- stats -->
+    <text x="64" y="772" font-family="Fraunces, serif" font-size="20" font-weight="600" fill="#3B2F26">6</text>
+    <text x="64" y="792" font-size="12" fill="#8A7B6B">saunariów</text>
+    <text x="184" y="772" font-family="Fraunces, serif" font-size="20" font-weight="600" fill="#3B2F26">40+</text>
+    <text x="184" y="792" font-size="12" fill="#8A7B6B">opisanych saun</text>
+    <text x="304" y="772" font-family="Fraunces, serif" font-size="20" font-weight="600" fill="#3B2F26">●</text>
+    <text x="304" y="792" font-size="12" fill="#8A7B6B">codziennie</text>
+  </g>
+  <rect x="40" y="110" width="390" height="800" rx="28" fill="none" stroke="#3B2A1E" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="235" y="900" font-size="13" fill="#8A7B6B" text-anchor="middle" opacity="0">.</text>
+
+  <!-- ===================== TELEFON 2: WYSZUKIWARKA ===================== -->
+  <g clip-path="url(#phone2)">
+    <rect x="510" y="110" width="390" height="800" fill="#FBF7F0"/>
+    <text x="534" y="160" font-size="13" font-weight="500" fill="#B0613B">⚙ Wyszukiwarka</text>
+    <text x="534" y="192" font-family="Fraunces, serif" font-size="26" font-weight="600" fill="#3B2F26">Znajdź swoje saunarium</text>
+    <text x="534" y="216" font-size="13" fill="#8A7B6B">Dziś jest środa, godzina 18:42.</text>
+    <!-- search -->
+    <rect x="534" y="232" width="342" height="46" rx="10" fill="#FFFEFB" stroke="#E7DECF"/>
+    <circle cx="560" cy="255" r="6" fill="none" stroke="#8A7B6B" stroke-width="2"/>
+    <line x1="564" y1="259" x2="569" y2="264" stroke="#8A7B6B" stroke-width="2"/>
+    <text x="580" y="260" font-size="14" fill="#8A7B6B">Szukaj po nazwie lub dzielnicy…</text>
+    <!-- chips wrap -->
+    <rect x="534" y="294" width="124" height="34" rx="17" fill="#B0613B"/>
+    <text x="596" y="316" font-size="13" fill="#FDFBF6" text-anchor="middle">Fińska / sucha</text>
+    <rect x="668" y="294" width="84" height="34" rx="17" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="710" y="316" font-size="13" fill="#3B2F26" text-anchor="middle">Parowa</text>
+    <rect x="762" y="294" width="96" height="34" rx="17" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="810" y="316" font-size="13" fill="#3B2F26" text-anchor="middle">Biosauna</text>
+    <!-- temp slider box -->
+    <rect x="534" y="342" width="342" height="74" rx="12" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="552" y="368" font-size="13" font-weight="500" fill="#3B2F26">🌡 Temperatura sauny</text>
+    <text x="858" y="368" font-size="13" font-weight="500" fill="#B0613B" text-anchor="end">60–95 °C</text>
+    <line x1="552" y1="394" x2="858" y2="394" stroke="#E7DECF" stroke-width="4" stroke-linecap="round"/>
+    <line x1="640" y1="394" x2="800" y2="394" stroke="#B0613B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="640" cy="394" r="9" fill="#FFFEFB" stroke="#B0613B" stroke-width="2"/>
+    <circle cx="800" cy="394" r="9" fill="#FFFEFB" stroke="#B0613B" stroke-width="2"/>
+    <!-- card -->
+    <rect x="534" y="436" width="342" height="436" rx="12" fill="#FFFEFB" stroke="#E7DECF"/>
+    <rect x="554" y="456" width="112" height="24" rx="6" fill="#EFE7DA"/>
+    <text x="562" y="473" font-size="12" fill="#5A4A3B">Stare Miasto</text>
+    <rect x="724" y="456" width="134" height="26" rx="13" fill="#2E7657" fill-opacity="0.12"/>
+    <circle cx="740" cy="469" r="4" fill="#2E7657"/>
+    <text x="752" y="473" font-size="12" font-weight="500" fill="#2E7657">Otwarte do 24:00</text>
+    <text x="554" y="520" font-family="Fraunces, serif" font-size="19" font-weight="600" fill="#3B2F26">Wrocławskie Centrum SPA</text>
+    <text x="554" y="548" font-size="13" fill="#8A7B6B">Zabytkowy obiekt w samym centrum miasta.</text>
+    <text x="554" y="586" font-size="12" fill="#4A3D31">📍 ul. Teatralna 10-12, Wrocław</text>
+    <text x="554" y="610" font-size="12" fill="#4A3D31">🕑 Pon – Niedz: 10:00 – 24:00</text>
+    <text x="554" y="634" font-size="12" fill="#4A3D31">♥ Przyjazne LGBT+</text>
+    <circle cx="676" cy="630" r="5" fill="#e40303"/><circle cx="690" cy="630" r="5" fill="#ff8c00"/><circle cx="704" cy="630" r="5" fill="#ffed00"/><circle cx="718" cy="630" r="5" fill="#008026"/><circle cx="732" cy="630" r="5" fill="#004dff"/>
+    <rect x="554" y="654" width="302" height="68" rx="8" fill="#2E7657" fill-opacity="0.06" stroke="#2E7657" stroke-opacity="0.35"/>
+    <text x="568" y="678" font-size="11" font-weight="600" fill="#2E7657">✦ NAJBLIŻSZA CEREMONIA DZIŚ</text>
+    <text x="568" y="702" font-size="13" fill="#3B2F26">18:30 · Ceremonia standardowa</text>
+    <text x="842" y="702" font-size="12" font-weight="500" fill="#B0613B" text-anchor="end">za 25 min</text>
+    <line x1="534" y1="828" x2="876" y2="828" stroke="#E7DECF"/>
+    <rect x="534" y="828" width="342" height="44" fill="#F1E9DC"/>
+    <text x="554" y="855" font-size="13" font-weight="500" fill="#B0613B">Zobacz sauny i pełny terminarz  →</text>
+  </g>
+  <rect x="510" y="110" width="390" height="800" rx="28" fill="none" stroke="#3B2A1E" stroke-opacity="0.25" stroke-width="2"/>
+
+  <text x="235" y="945" font-size="13" fill="#8A7B6B" text-anchor="middle">Mobilny hero</text>
+  <text x="705" y="945" font-size="13" fill="#8A7B6B" text-anchor="middle">Mobilna wyszukiwarka</text>
+</svg>

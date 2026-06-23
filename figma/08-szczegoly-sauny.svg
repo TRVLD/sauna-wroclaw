@@ -1,0 +1,47 @@
+<svg width="900" height="660" viewBox="0 0 900 660" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>08 — Szczegóły sauny (dialog)</title>
+  <!-- przyciemnione tło strony -->
+  <rect width="900" height="660" fill="#3B2A1E" fill-opacity="0.55"/>
+
+  <!-- okno dialogu -->
+  <g>
+    <rect x="250" y="60" width="480" height="540" rx="16" fill="#FFFEFB" stroke="#E7DECF"/>
+
+    <!-- przycisk zamknięcia -->
+    <path d="M696 92 l16 16 M712 92 l-16 16" stroke="#8A7B6B" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- nagłówek -->
+    <text x="282" y="118" font-size="28" fill="#B0613B">♨</text>
+    <text x="318" y="122" font-family="Fraunces, serif" font-size="26" font-weight="600" fill="#3B2F26">Sauna fińska „Korkea”</text>
+    <text x="282" y="150" font-size="14" fill="#8A7B6B">Fińska / sucha · Saunarium Aquapark Wrocław</text>
+
+    <!-- badges -->
+    <rect x="282" y="170" width="120" height="26" rx="6" fill="#EFE7DA"/>
+    <text x="294" y="187" font-size="12" fill="#5A4A3B">Fińska / sucha</text>
+    <rect x="410" y="170" width="106" height="26" rx="6" fill="none" stroke="#E7DECF"/>
+    <text x="422" y="187" font-size="12" fill="#5A4A3B">Wewnętrzna</text>
+
+    <!-- temp + wilgotność -->
+    <path d="M290 224 v-12 a4 4 0 0 1 8 0 v12 a6 6 0 1 1 -8 0z" fill="none" stroke="#B0613B" stroke-width="1.6"/>
+    <text x="308" y="226" font-size="14" fill="#3B2F26">85–95 °C</text>
+    <path d="M408 210 c-5 6 -8 10 -8 14 a8 8 0 0 0 16 0 c0 -4 -3 -8 -8 -14z" fill="none" stroke="#B0613B" stroke-width="1.6"/>
+    <text x="426" y="226" font-size="14" fill="#3B2F26">10–20%</text>
+
+    <!-- cechy -->
+    <g font-size="14" fill="#4A3D31">
+      <text x="282" y="266"><tspan fill="#B0613B">•</tspan>  Główna, wielopoziomowa sauna wewnętrzna.</text>
+      <text x="282" y="294"><tspan fill="#B0613B">•</tspan>  Temperatura rośnie wraz z wysokością ławy.</text>
+      <text x="282" y="322"><tspan fill="#B0613B">•</tspan>  Codzienne seanse aromatyczne z saunamistrzem.</text>
+    </g>
+
+    <!-- karta lokalizacji -->
+    <rect x="282" y="356" width="416" height="84" rx="10" fill="#F1E9DC" stroke="#E7DECF"/>
+    <path d="M306 384 a7 7 0 1 1 14 0 c0 6 -7 13 -7 13 c0 0 -7 -7 -7 -13z" fill="#B0613B" fill-opacity="0.2" stroke="#B0613B" stroke-width="1.6"/>
+    <text x="334" y="386" font-size="14" font-weight="600" fill="#3B2F26">Saunarium Aquapark Wrocław</text>
+    <text x="334" y="408" font-size="13" fill="#8A7B6B">ul. Borowska 99, 50-558 Wrocław</text>
+    <text x="334" y="428" font-size="13" fill="#B0613B">Otwórz w Mapach Google ↗</text>
+
+    <!-- podpis -->
+    <text x="490" y="480" font-size="13" fill="#8A7B6B" text-anchor="middle">Otwierany po kliknięciu plakietki dopasowanej sauny w wyszukiwarce.</text>
+  </g>
+</svg>

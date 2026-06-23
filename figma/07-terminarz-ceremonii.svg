@@ -1,0 +1,92 @@
+<svg width="820" height="880" viewBox="0 0 820 880" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>07 — Terminarz ceremonii (tygodniowy)</title>
+  <rect width="820" height="880" fill="#FBF7F0"/>
+
+  <text x="60" y="60" font-size="14" font-weight="500" fill="#2E7657">✦ TERMINARZ CEREMONII</text>
+  <text x="60" y="98" font-family="Fraunces, serif" font-size="30" font-weight="600" fill="#3B2F26">Saunarium Aquapark Wrocław</text>
+  <text x="60" y="124" font-size="15" fill="#8A7B6B">Pełny harmonogram seansów — przełączaj dni tygodnia w zakładkach.</text>
+
+  <!-- Tabs (dni tygodnia) -->
+  <rect x="60" y="148" width="700" height="48" rx="10" fill="#EFE7DA"/>
+  <!-- active: Środa -->
+  <rect x="266" y="154" width="96" height="36" rx="7" fill="#FFFEFB" stroke="#E7DECF"/>
+  <g font-size="14" text-anchor="middle">
+    <text x="112" y="177" fill="#7A6A58">Pon</text>
+    <text x="214" y="177" fill="#7A6A58">Wt</text>
+    <text x="314" y="177" font-weight="600" fill="#3B2F26">Śr</text>
+    <text x="414" y="177" fill="#7A6A58">Czw</text>
+    <text x="510" y="177" fill="#7A6A58">Pt</text>
+    <text x="610" y="177" fill="#7A6A58">Sob</text>
+    <text x="710" y="177" fill="#7A6A58">Niedz</text>
+  </g>
+
+  <!-- Lista ceremonii -->
+  <g font-size="14">
+    <!-- 10:00 -->
+    <rect x="60" y="222" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="249" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">10:00</text>
+    <text x="150" y="249" fill="#4A3D31">Ceremonia zapachowa</text>
+
+    <!-- 11:00 płatne -->
+    <rect x="60" y="274" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="301" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">11:00</text>
+    <text x="150" y="301" fill="#4A3D31">Ceremonia Kelo (automat)</text>
+    <rect x="648" y="285" width="92" height="24" rx="6" fill="none" stroke="#E7DECF"/>
+    <text x="694" y="301" font-size="12" fill="#7A6A58" text-anchor="middle">◎ płatne</text>
+
+    <!-- 13:00 -->
+    <rect x="60" y="326" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="353" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">13:00</text>
+    <text x="150" y="353" fill="#4A3D31">Ceremonia zapachowa</text>
+
+    <!-- 14:00 aromaterapia -->
+    <rect x="60" y="378" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="405" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">14:00</text>
+    <text x="150" y="405" fill="#4A3D31">Aromaterapia</text>
+
+    <!-- 17:00 -->
+    <rect x="60" y="430" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="457" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">17:00</text>
+    <text x="150" y="457" fill="#4A3D31">Ceremonia zapachowa</text>
+
+    <!-- 19:00 trwa teraz (akcent) -->
+    <rect x="60" y="482" width="700" height="44" rx="8" fill="#2E7657" fill-opacity="0.10" stroke="#2E7657"/>
+    <text x="80" y="509" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">19:00</text>
+    <text x="150" y="509" fill="#3B2F26">Ceremonia zapachowa</text>
+    <rect x="676" y="493" width="64" height="24" rx="12" fill="#2E7657"/>
+    <text x="708" y="509" font-size="12" font-weight="600" fill="#FDFBF6" text-anchor="middle">trwa</text>
+
+    <!-- 19:15 płatne (seans specjalny) -->
+    <rect x="60" y="534" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="561" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">19:15</text>
+    <text x="150" y="561" fill="#4A3D31">Seans specjalny</text>
+    <rect x="648" y="545" width="92" height="24" rx="6" fill="none" stroke="#E7DECF"/>
+    <text x="694" y="561" font-size="12" fill="#7A6A58" text-anchor="middle">◎ płatne</text>
+
+    <!-- 20:00 -->
+    <rect x="60" y="586" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="613" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">20:00</text>
+    <text x="150" y="613" fill="#4A3D31">Aromaterapia</text>
+
+    <!-- 21:00 -->
+    <rect x="60" y="638" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="80" y="665" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26">21:00</text>
+    <text x="150" y="665" fill="#4A3D31">Ceremonia zapachowa</text>
+
+    <!-- 22:00 minione (wyszarzone) -->
+    <rect x="60" y="690" width="700" height="44" rx="8" fill="#FFFEFB" stroke="#E7DECF" opacity="0.5"/>
+    <text x="80" y="717" font-family="'Geist Mono', monospace" font-weight="600" fill="#3B2F26" opacity="0.5">22:00</text>
+    <text x="150" y="717" fill="#4A3D31" opacity="0.5">Ceremonia zapachowa</text>
+  </g>
+
+  <!-- Legenda -->
+  <text x="60" y="780" font-size="13" font-weight="600" fill="#3B2F26">Legenda stanów wiersza:</text>
+  <g font-size="13">
+    <rect x="60" y="796" width="220" height="40" rx="8" fill="#2E7657" fill-opacity="0.10" stroke="#2E7657"/>
+    <text x="76" y="821" fill="#3B2F26">Ceremonia trwa teraz</text>
+    <rect x="300" y="796" width="220" height="40" rx="8" fill="#FFFEFB" stroke="#E7DECF"/>
+    <text x="316" y="821" fill="#4A3D31">Nadchodząca / standardowa</text>
+    <rect x="540" y="796" width="220" height="40" rx="8" fill="#FFFEFB" stroke="#E7DECF" opacity="0.5"/>
+    <text x="556" y="821" fill="#4A3D31" opacity="0.6">Ceremonia już się odbyła</text>
+  </g>
+</svg>

@@ -1,0 +1,122 @@
+<svg width="1280" height="620" viewBox="0 0 1280 620" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif">
+  <title>06 — Karta saunarium (stany)</title>
+  <rect width="1280" height="620" fill="#FBF7F0"/>
+
+  <text x="60" y="60" font-family="Fraunces, serif" font-size="34" font-weight="600" fill="#3B2F26">Karta saunarium — stany</text>
+  <text x="60" y="90" font-size="16" fill="#8A7B6B">Komponent listy wyników: licznik otwarcia, ocena LGBT+ i pole najbliższej ceremonii w trzech wariantach.</text>
+
+  <!-- ===================== KARTA 1: otwarte + nadchodząca ceremonia ===================== -->
+  <g transform="translate(60,130)">
+    <rect width="360" height="440" rx="12" fill="#FFFEFB" stroke="#E7DECF"/>
+    <!-- badges -->
+    <rect x="20" y="20" width="112" height="24" rx="6" fill="#EFE7DA"/>
+    <text x="28" y="37" font-size="12" fill="#5A4A3B">Stare Miasto</text>
+    <rect x="20" y="52" width="74" height="24" rx="6" fill="none" stroke="#E7DECF"/>
+    <text x="28" y="69" font-size="12" fill="#5A4A3B">9 saun</text>
+    <!-- licznik: otwarte -->
+    <rect x="196" y="20" width="144" height="26" rx="13" fill="#2E7657" fill-opacity="0.12"/>
+    <circle cx="212" cy="33" r="4" fill="#2E7657"/>
+    <text x="224" y="37" font-size="12" font-weight="500" fill="#2E7657">Otwarte do 24:00</text>
+    <!-- nazwa -->
+    <text x="20" y="116" font-family="Fraunces, serif" font-size="20" font-weight="600" fill="#3B2F26">Wrocławskie Centrum SPA</text>
+    <!-- opis -->
+    <text x="20" y="144" font-size="13" fill="#8A7B6B"><tspan x="20" dy="0">Zabytkowy, klimatyczny obiekt w centrum.</tspan><tspan x="20" dy="18">Sauny suche, łaźnie parowe i basen z 1897 r.</tspan></text>
+    <!-- meta -->
+    <path d="M22 188 a5 5 0 1 1 10 0 c0 4 -5 9 -5 9 c0 0 -5 -5 -5 -9z" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <text x="40" y="192" font-size="12" fill="#4A3D31">ul. Teatralna 10-12, 50-055 Wrocław</text>
+    <circle cx="27" cy="214" r="6" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <path d="M27 211 v4 h3" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <text x="40" y="218" font-size="12" fill="#4A3D31">Pon – Niedz: 10:00 – 24:00</text>
+    <path d="M27 236 c-3 -4 -9 -1 -9 4 c0 4 9 9 9 9 c0 0 9 -5 9 -9 c0 -5 -6 -8 -9 -4z" fill="#B0613B" fill-opacity="0.2" stroke="#B0613B" stroke-width="1.2"/>
+    <text x="40" y="244" font-size="12" fill="#4A3D31">Przyjazne LGBT+</text>
+    <!-- rainbow rating 5/5 -->
+    <circle cx="148" cy="240" r="5" fill="#e40303"/>
+    <circle cx="162" cy="240" r="5" fill="#ff8c00"/>
+    <circle cx="176" cy="240" r="5" fill="#ffed00"/>
+    <circle cx="190" cy="240" r="5" fill="#008026"/>
+    <circle cx="204" cy="240" r="5" fill="#004dff"/>
+    <!-- pole ceremonii -->
+    <rect x="20" y="266" width="320" height="68" rx="8" fill="#2E7657" fill-opacity="0.06" stroke="#2E7657" stroke-opacity="0.35"/>
+    <text x="34" y="290" font-size="11" font-weight="600" letter-spacing="0.5" fill="#2E7657">✦ NAJBLIŻSZA CEREMONIA DZIŚ</text>
+    <text x="34" y="314" font-size="14" fill="#3B2F26"><tspan font-family="'Geist Mono', monospace" font-weight="600">18:30</tspan> · Ceremonia standardowa</text>
+    <text x="326" y="314" font-size="12" font-weight="500" fill="#B0613B" text-anchor="end">za 25 min</text>
+    <!-- stopka -->
+    <path d="M0 396 h360" stroke="#E7DECF"/>
+    <rect x="0" y="396" width="360" height="44" fill="#F1E9DC"/>
+    <rect x="0" y="396" width="360" height="44" fill="#FFFEFB" fill-opacity="0"/>
+    <text x="20" y="423" font-size="13" font-weight="500" fill="#B0613B">Zobacz sauny i pełny terminarz</text>
+    <path d="M322 419 h12 M329 414 l5 5 l-5 5" fill="none" stroke="#B0613B" stroke-width="1.6"/>
+    <rect x="0" y="396" width="360" height="44" rx="0" fill="none"/>
+  </g>
+
+  <!-- ===================== KARTA 2: ceremonia trwa teraz ===================== -->
+  <g transform="translate(460,130)">
+    <rect width="360" height="440" rx="12" fill="#FFFEFB" stroke="#E7DECF"/>
+    <rect x="20" y="20" width="124" height="24" rx="6" fill="#EFE7DA"/>
+    <text x="28" y="37" font-size="12" fill="#5A4A3B">Borowska / Gaj</text>
+    <rect x="20" y="52" width="80" height="24" rx="6" fill="none" stroke="#E7DECF"/>
+    <text x="28" y="69" font-size="12" fill="#5A4A3B">15 saun</text>
+    <rect x="196" y="20" width="144" height="26" rx="13" fill="#2E7657" fill-opacity="0.12"/>
+    <circle cx="212" cy="33" r="4" fill="#2E7657"/>
+    <text x="224" y="37" font-size="12" font-weight="500" fill="#2E7657">Otwarte do 23:00</text>
+    <text x="20" y="116" font-family="Fraunces, serif" font-size="20" font-weight="600" fill="#3B2F26">Saunarium Aquapark Wrocław</text>
+    <text x="20" y="144" font-size="13" fill="#8A7B6B"><tspan x="20" dy="0">Największy obiekt w mieście — ponad 20 saun</tspan><tspan x="20" dy="18">i rozbudowana strefa zewnętrzna z ogrodem.</tspan></text>
+    <path d="M22 188 a5 5 0 1 1 10 0 c0 4 -5 9 -5 9 c0 0 -5 -5 -5 -9z" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <text x="40" y="192" font-size="12" fill="#4A3D31">ul. Borowska 99, 50-558 Wrocław</text>
+    <circle cx="27" cy="214" r="6" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <path d="M27 211 v4 h3" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <text x="40" y="218" font-size="12" fill="#4A3D31">Pon – Niedz: 08:00 – 23:00</text>
+    <path d="M27 236 c-3 -4 -9 -1 -9 4 c0 4 9 9 9 9 c0 0 9 -5 9 -9 c0 -5 -6 -8 -9 -4z" fill="#B0613B" fill-opacity="0.2" stroke="#B0613B" stroke-width="1.2"/>
+    <text x="40" y="244" font-size="12" fill="#4A3D31">Przyjazne LGBT+</text>
+    <circle cx="148" cy="240" r="5" fill="#e40303"/>
+    <circle cx="162" cy="240" r="5" fill="#ff8c00"/>
+    <circle cx="176" cy="240" r="5" fill="#ffed00"/>
+    <circle cx="190" cy="240" r="5" fill="#008026"/>
+    <circle cx="204" cy="240" r="5" fill="none" stroke="#D8CDBB" stroke-width="1.5"/>
+    <!-- pole ceremonii: trwa teraz (mocniejszy akcent) -->
+    <rect x="20" y="266" width="320" height="68" rx="8" fill="#2E7657" fill-opacity="0.12" stroke="#2E7657"/>
+    <text x="34" y="290" font-size="11" font-weight="600" letter-spacing="0.5" fill="#2E7657">✦ CEREMONIA TRWA TERAZ</text>
+    <text x="34" y="314" font-size="14" fill="#3B2F26"><tspan font-family="'Geist Mono', monospace" font-weight="600">19:00</tspan> · Ceremonia zapachowa</text>
+    <rect x="276" y="300" width="60" height="22" rx="11" fill="#2E7657"/>
+    <text x="306" y="315" font-size="11" font-weight="600" fill="#FDFBF6" text-anchor="middle">trwa</text>
+    <path d="M0 396 h360" stroke="#E7DECF"/>
+    <rect x="0" y="396" width="360" height="44" fill="#F1E9DC"/>
+    <text x="20" y="423" font-size="13" font-weight="500" fill="#B0613B">Zobacz sauny i pełny terminarz</text>
+    <path d="M322 419 h12 M329 414 l5 5 l-5 5" fill="none" stroke="#B0613B" stroke-width="1.6"/>
+  </g>
+
+  <!-- ===================== KARTA 3: zamknięte + brak ceremonii ===================== -->
+  <g transform="translate(860,130)">
+    <rect width="360" height="440" rx="12" fill="#FFFEFB" stroke="#E7DECF"/>
+    <rect x="20" y="20" width="160" height="24" rx="6" fill="#EFE7DA"/>
+    <text x="28" y="37" font-size="12" fill="#5A4A3B">Fabryczna / Pilczyce</text>
+    <rect x="20" y="52" width="74" height="24" rx="6" fill="none" stroke="#E7DECF"/>
+    <text x="28" y="69" font-size="12" fill="#5A4A3B">5 saun</text>
+    <!-- licznik: zamknięte (destructive) -->
+    <rect x="216" y="20" width="124" height="26" rx="13" fill="#D64545" fill-opacity="0.12"/>
+    <circle cx="232" cy="33" r="4" fill="#D64545"/>
+    <text x="244" y="37" font-size="12" font-weight="500" fill="#D64545">Zamknięte</text>
+    <text x="20" y="116" font-family="Fraunces, serif" font-size="20" font-weight="600" fill="#3B2F26">Sauna Pływalnia Orbita</text>
+    <text x="20" y="144" font-size="13" fill="#8A7B6B"><tspan x="20" dy="0">Kameralna strefa (fińska, parowa, infrared)</tspan><tspan x="20" dy="18">przy krytej pływalni na zachodzie miasta.</tspan></text>
+    <path d="M22 188 a5 5 0 1 1 10 0 c0 4 -5 9 -5 9 c0 0 -5 -5 -5 -9z" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <text x="40" y="192" font-size="12" fill="#4A3D31">ul. Wejherowska 34, 54-239 Wrocław</text>
+    <circle cx="27" cy="214" r="6" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <path d="M27 211 v4 h3" fill="none" stroke="#B0613B" stroke-width="1.5"/>
+    <text x="40" y="218" font-size="12" fill="#4A3D31">Pon – Niedz: 07:00 – 22:00</text>
+    <path d="M27 236 c-3 -4 -9 -1 -9 4 c0 4 9 9 9 9 c0 0 9 -5 9 -9 c0 -5 -6 -8 -9 -4z" fill="#B0613B" fill-opacity="0.2" stroke="#B0613B" stroke-width="1.2"/>
+    <text x="40" y="244" font-size="12" fill="#4A3D31">Przyjazne LGBT+</text>
+    <circle cx="148" cy="240" r="5" fill="#e40303"/>
+    <circle cx="162" cy="240" r="5" fill="none" stroke="#D8CDBB" stroke-width="1.5"/>
+    <circle cx="176" cy="240" r="5" fill="none" stroke="#D8CDBB" stroke-width="1.5"/>
+    <circle cx="190" cy="240" r="5" fill="none" stroke="#D8CDBB" stroke-width="1.5"/>
+    <circle cx="204" cy="240" r="5" fill="none" stroke="#D8CDBB" stroke-width="1.5"/>
+    <!-- pole ceremonii: brak (dashed) -->
+    <rect x="20" y="266" width="320" height="68" rx="8" fill="#FFFEFB" stroke="#D8CDBB" stroke-dasharray="5 4"/>
+    <text x="180" y="305" font-size="13" fill="#8A7B6B" text-anchor="middle">Na dziś nie ma już zaplanowanych</text>
+    <text x="180" y="324" font-size="13" fill="#8A7B6B" text-anchor="middle">ceremonii.</text>
+    <path d="M0 396 h360" stroke="#E7DECF"/>
+    <rect x="0" y="396" width="360" height="44" fill="#F1E9DC"/>
+    <text x="20" y="423" font-size="13" font-weight="500" fill="#B0613B">Zobacz sauny i pełny terminarz</text>
+    <path d="M322 419 h12 M329 414 l5 5 l-5 5" fill="none" stroke="#B0613B" stroke-width="1.6"/>
+  </g>
+</svg>
