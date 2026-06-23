@@ -16,6 +16,12 @@ własnego pliku `.fig` poza aplikacją, dlatego SVG to najpewniejszy sposób na
 | `03-szczegoly-obiektu.svg` | Okno szczegółów obiektu (dialog) | 1440 × 1040 |
 | `04-zasady.svg` | Zasady poprawnego saunowania | 1440 × 900 |
 | `05-suwak-temperatury-stany.svg` | Stany komponentu suwaka temperatury | — |
+| `06-karta-saunarium.svg` | Karta saunarium w 3 stanach (otwarte / ceremonia trwa / zamknięte) | 1280 × 620 |
+| `07-terminarz-ceremonii.svg` | Tygodniowy terminarz ceremonii (zakładki + lista) | 820 × 880 |
+| `08-szczegoly-sauny.svg` | Okno szczegółów pojedynczej sauny (dialog) | 900 × 660 |
+| `09-komponenty-stany.svg` | Biblioteka stanów: licznik, ocena LGBT+, plakietki, przyciski, filtry | 1200 × 780 |
+| `10-stopka-i-puste-stany.svg` | Stopka, brak wyników, stan wczytywania | 1440 × 720 |
+| `11-mobile.svg` | Widoki mobilne: hero i wyszukiwarka (390 px) | 940 × 960 |
 
 ## Jak otworzyć w Figmie
 
